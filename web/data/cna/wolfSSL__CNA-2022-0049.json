@@ -100,9 +100,74 @@
       }
     },
     {
-      "cveId": "CVE-2026-83540",
+      "cveId": "CVE-2026-89133",
       "assigningCna": "wolfSSL",
-      "datePublished": "2026-10-07",
+      "datePublished": "2026-09-27",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-89135",
+      "assigningCna": "wolfSSL",
+      "datePublished": "2026-09-27",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-89134",
+      "assigningCna": "wolfSSL",
+      "datePublished": "2026-09-27",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-89136",
+      "assigningCna": "wolfSSL",
+      "datePublished": "2026-09-27",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-89102",
+      "assigningCna": "wolfSSL",
+      "datePublished": "2026-09-27",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-11310",
+      "assigningCna": "wolfSSL",
+      "datePublished": "2026-06-25",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -113,9 +178,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-83742",
+      "cveId": "CVE-2026-11703",
       "assigningCna": "wolfSSL",
-      "datePublished": "2026-10-07",
+      "datePublished": "2026-06-25",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -126,9 +191,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-122046",
+      "cveId": "CVE-2026-11999",
       "assigningCna": "wolfSSL",
-      "datePublished": "2026-12-19",
+      "datePublished": "2026-06-25",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -282,74 +347,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-89133",
+      "cveId": "CVE-2026-83540",
       "assigningCna": "wolfSSL",
-      "datePublished": "2026-09-27",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-89135",
-      "assigningCna": "wolfSSL",
-      "datePublished": "2026-09-27",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-89134",
-      "assigningCna": "wolfSSL",
-      "datePublished": "2026-09-27",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-89136",
-      "assigningCna": "wolfSSL",
-      "datePublished": "2026-09-27",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-89102",
-      "assigningCna": "wolfSSL",
-      "datePublished": "2026-09-27",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-11310",
-      "assigningCna": "wolfSSL",
-      "datePublished": "2026-06-25",
+      "datePublished": "2026-10-07",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -360,9 +360,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-11703",
+      "cveId": "CVE-2026-83742",
       "assigningCna": "wolfSSL",
-      "datePublished": "2026-06-25",
+      "datePublished": "2026-10-07",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -373,9 +373,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-11999",
+      "cveId": "CVE-2026-122046",
       "assigningCna": "wolfSSL",
-      "datePublished": "2026-06-25",
+      "datePublished": "2026-12-19",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

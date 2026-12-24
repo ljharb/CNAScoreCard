@@ -142,7 +142,7 @@
     },
     {
       "cna_name": "VulDB",
-      "total_improvement": 123.7451020829037,
+      "total_improvement": 124.19028340080972,
       "category_improvements": {
         "root_cause_analysis": {
           "first_period": 100.0,
@@ -161,11 +161,11 @@
         },
         "patch_information": {
           "first_period": 4.615384615384616,
-          "last_period": 32.975871313672926,
-          "improvement": 28.36048669828831
+          "last_period": 33.421052631578945,
+          "improvement": 28.80566801619433
         }
       },
-      "total_cves_analyzed": 13752,
+      "total_cves_analyzed": 13759,
       "analysis_days": 598
     },
     {
@@ -253,35 +253,35 @@
       "analysis_days": 98
     },
     {
-      "cna_name": "Sonatype",
-      "total_improvement": 109.375,
+      "cna_name": "mitre",
+      "total_improvement": 113.46646185355867,
       "category_improvements": {
         "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
+          "first_period": 70.96774193548386,
+          "last_period": 88.8888888888889,
+          "improvement": 17.921146953405042
         },
         "severity_and_impact": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
+          "first_period": 41.93548387096774,
+          "last_period": 88.8888888888889,
+          "improvement": 46.95340501792116
         },
         "software_identification": {
-          "first_period": 25.0,
-          "last_period": 100.0,
-          "improvement": 75.0
+          "first_period": 38.70967741935484,
+          "last_period": 58.73015873015872,
+          "improvement": 20.02048131080388
         },
         "patch_information": {
-          "first_period": 62.5,
-          "last_period": 96.875,
-          "improvement": 34.375
+          "first_period": 0.0,
+          "last_period": 28.57142857142857,
+          "improvement": 28.57142857142857
         }
       },
-      "total_cves_analyzed": 66,
-      "analysis_days": 23
+      "total_cves_analyzed": 7558,
+      "analysis_days": 557
     }
   ],
-  "generated_at": "2026-12-24T12:09:08.919219",
+  "generated_at": "2026-12-24T18:07:58.382074",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10

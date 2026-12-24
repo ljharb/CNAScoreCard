@@ -59,9 +59,9 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-22879",
+      "cveId": "CVE-2026-11316",
       "assigningCna": "talos",
-      "datePublished": "2026-06-25",
+      "datePublished": "2026-11-10",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -72,7 +72,20 @@
       }
     },
     {
-      "cveId": "CVE-2026-35557",
+      "cveId": "CVE-2026-11315",
+      "assigningCna": "talos",
+      "datePublished": "2026-11-10",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-40428",
       "assigningCna": "talos",
       "datePublished": "2026-12-16",
       "totalCveScore": 80,
@@ -85,7 +98,20 @@
       }
     },
     {
-      "cveId": "CVE-2026-35499",
+      "cveId": "CVE-2026-40696",
+      "assigningCna": "talos",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-40627",
       "assigningCna": "talos",
       "datePublished": "2026-10-20",
       "totalCveScore": 80,
@@ -98,9 +124,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-35498",
+      "cveId": "CVE-2026-40615",
       "assigningCna": "talos",
-      "datePublished": "2026-12-16",
+      "datePublished": "2026-10-20",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -241,9 +267,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-11316",
+      "cveId": "CVE-2026-22879",
       "assigningCna": "talos",
-      "datePublished": "2026-11-10",
+      "datePublished": "2026-06-25",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -254,20 +280,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-11315",
-      "assigningCna": "talos",
-      "datePublished": "2026-11-10",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-40428",
+      "cveId": "CVE-2026-35557",
       "assigningCna": "talos",
       "datePublished": "2026-12-16",
       "totalCveScore": 80,
@@ -280,35 +293,22 @@
       }
     },
     {
-      "cveId": "CVE-2026-40696",
+      "cveId": "CVE-2026-35499",
+      "assigningCna": "talos",
+      "datePublished": "2026-10-20",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-35498",
       "assigningCna": "talos",
       "datePublished": "2026-12-16",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-40627",
-      "assigningCna": "talos",
-      "datePublished": "2026-10-20",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-40615",
-      "assigningCna": "talos",
-      "datePublished": "2026-10-20",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

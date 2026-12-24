@@ -125,9 +125,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-88922",
+      "cveId": "CVE-2026-107347",
       "assigningCna": "HashiCorp",
-      "datePublished": "2026-09-15",
+      "datePublished": "2026-10-29",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -138,9 +138,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-88021",
+      "cveId": "CVE-2026-89322",
       "assigningCna": "HashiCorp",
-      "datePublished": "2026-09-10",
+      "datePublished": "2026-10-07",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -242,9 +242,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-107347",
+      "cveId": "CVE-2026-88922",
       "assigningCna": "HashiCorp",
-      "datePublished": "2026-10-29",
+      "datePublished": "2026-09-15",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -255,9 +255,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-89322",
+      "cveId": "CVE-2026-88021",
       "assigningCna": "HashiCorp",
-      "datePublished": "2026-10-07",
+      "datePublished": "2026-09-10",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

@@ -98,9 +98,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-17539",
+      "cveId": "CVE-2026-11796",
       "assigningCna": "Hitachi_Energy",
-      "datePublished": "2026-09-03",
+      "datePublished": "2026-09-29",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -163,9 +163,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-11796",
+      "cveId": "CVE-2026-17539",
       "assigningCna": "Hitachi_Energy",
-      "datePublished": "2026-09-29",
+      "datePublished": "2026-09-03",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
