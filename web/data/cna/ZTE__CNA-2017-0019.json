@@ -29,8 +29,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 138,
-  "active_cna_count": 394,
-  "percentile": 65.2,
+  "active_cna_count": 395,
+  "percentile": 65.3,
   "cna_scoring": [
     {
       "total_cves": 32,
@@ -54,9 +54,9 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-40000",
+      "cveId": "CVE-2026-118889",
       "assigningCna": "ZTE",
-      "datePublished": "2026-07-27",
+      "datePublished": "2026-11-23",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -67,9 +67,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-118889",
+      "cveId": "CVE-2026-40000",
       "assigningCna": "ZTE",
-      "datePublished": "2026-11-23",
+      "datePublished": "2026-07-27",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
