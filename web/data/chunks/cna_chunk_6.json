@@ -5,16 +5,239 @@
   "count": 50,
   "items": [
     {
-      "shortName": "Zscaler",
-      "detailFile": "Zscaler__CNA-2020-0009.json",
-      "organizationName": "Zscaler, Inc.",
+      "shortName": "Jaspersoft",
+      "detailFile": "Jaspersoft__CNA-2025-0020.json",
+      "organizationName": "Jaspersoft",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 138,
-      "active_cna_count": 395,
-      "percentile": 65.3,
+      "rank": 137,
+      "active_cna_count": 393,
+      "percentile": 65.4,
+      "total_cves": 1,
+      "recent_cves": 1,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 80.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Jaspersoft products and services only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://community.jaspersoft.com/advisories/"
+        }
+      ],
+      "officialCnaID": "CNA-2025-0020",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://community.jaspersoft.com/security/"
+        }
+      ]
+    },
+    {
+      "shortName": "Fortra",
+      "detailFile": "Fortra__CNA-2023-0082.json",
+      "organizationName": "Fortra, LLC",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Researcher"
+      ],
+      "rank": 137,
+      "active_cna_count": 393,
+      "percentile": 65.4,
+      "total_cves": 29,
+      "recent_cves": 29,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 80.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "All Fortra products and vulnerabilities discovered by Fortra in other products not covered by the scope of another CNA.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.fortra.com/security"
+        }
+      ],
+      "officialCnaID": "CNA-2023-0082",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.fortra.com/security/policy"
+        }
+      ]
+    },
+    {
+      "shortName": "upKeeper",
+      "detailFile": "upKeeper__CNA-2024-0043.json",
+      "organizationName": "upKeeper Solutions",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 137,
+      "active_cna_count": 393,
+      "percentile": 65.4,
+      "total_cves": 2,
+      "recent_cves": 2,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 80.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "All upKeeper Solutions products, excluding end-of-life (EOL) as listed in the upKeeper Solutions End of Life Policy.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://support.upkeeper.se/hc/en-us/articles/14170844051868-Security-Advisories"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0043",
+      "country": "Sweden",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://support.upkeeper.se/hc/en-us/articles/14123589368092-Coordinated-Vulnerability-Disclosure"
+        }
+      ]
+    },
+    {
+      "shortName": "ZTE",
+      "detailFile": "ZTE__CNA-2017-0019.json",
+      "organizationName": "ZTE Corporation",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 137,
+      "active_cna_count": 393,
+      "percentile": 65.4,
+      "total_cves": 32,
+      "recent_cves": 32,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 80.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "<a href='https://www.zte.com.cn/global/products' target='_blank'>ZTE products</a> only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "http://support.zte.com.cn/support/news/NewsMain.aspx"
+        }
+      ],
+      "officialCnaID": "CNA-2017-0019",
+      "country": "China",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.zte.com.cn/global/cybersecurity/ztepsirt/bug-bounty/products.html"
+        }
+      ]
+    },
+    {
+      "shortName": "Pega",
+      "detailFile": "Pega__CNA-2020-0012.json",
+      "organizationName": "Pegasystems Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 137,
+      "active_cna_count": 393,
+      "percentile": 65.4,
+      "total_cves": 6,
+      "recent_cves": 6,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 80.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Pegasystems products only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.pega.com/trust/security-advisories"
+        }
+      ],
+      "officialCnaID": "CNA-2020-0012",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.pega.com/responsible-disclosure-policy"
+        }
+      ]
+    },
+    {
+      "shortName": "HiddenLayer",
+      "detailFile": "HiddenLayer__CNA-2023-0084.json",
+      "organizationName": "HiddenLayer, Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Hosted Service",
+        "Researcher"
+      ],
+      "rank": 137,
+      "active_cna_count": 393,
+      "percentile": 65.4,
       "total_cves": 10,
       "recent_cves": 10,
       "is_active": true,
@@ -31,35 +254,34 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Zscaler issues only.",
+      "scope": "All HiddenLayer systems, services, and products, as well as vulnerabilities in third-party software discovered by HiddenLayer that are not in another CNA’s scope.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://trust.zscaler.com/security-advisories"
+          "url": "https://hiddenlayer.com/research/"
         }
       ],
-      "officialCnaID": "CNA-2020-0009",
+      "officialCnaID": "CNA-2023-0084",
       "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.zscaler.com/company/vulnerability-disclosure-program"
+          "url": "https://hiddenlayer.com/vulnerability-disclosure-policy/"
         }
       ]
     },
     {
-      "shortName": "Forescout",
-      "detailFile": "Forescout__CNA-2024-0048.json",
-      "organizationName": "Forescout Technologies",
+      "shortName": "Canon",
+      "detailFile": "Canon__CNA-2022-0054.json",
+      "organizationName": "Canon Inc.",
       "cnaType": "Vendor",
       "cnaTypes": [
-        "Vendor",
-        "Researcher"
+        "Vendor"
       ],
-      "rank": 138,
-      "active_cna_count": 395,
-      "percentile": 65.3,
+      "rank": 137,
+      "active_cna_count": 393,
+      "percentile": 65.4,
       "total_cves": 1,
       "recent_cves": 1,
       "is_active": true,
@@ -76,36 +298,36 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Vulnerabilities in Forescout products and vulnerabilities in other products discovered by Forescout that are not in another CNA's scope.",
+      "scope": "Vulnerabilities in products and services under the Canon brand.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://docs.forescout.com/bundle/vulnerabilities/"
+          "url": "https://psirt.canon/advisory-information/"
         }
       ],
-      "officialCnaID": "CNA-2024-0048",
-      "country": "USA",
+      "officialCnaID": "CNA-2022-0054",
+      "country": "Japan",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.forescout.com/security-disclosure/"
+          "url": "https://psirt.canon/vulnerability-disclosure-policy/"
         }
       ]
     },
     {
-      "shortName": "OTRS",
-      "detailFile": "OTRS__CNA-2019-0015.json",
-      "organizationName": "EasyVista-OTRS GmbH",
-      "cnaType": "Vendor",
+      "shortName": "cirosec",
+      "detailFile": "cirosec__CNA-2024-0027.json",
+      "organizationName": "cirosec GmbH",
+      "cnaType": "Researcher",
       "cnaTypes": [
-        "Vendor"
+        "Researcher"
       ],
-      "rank": 138,
-      "active_cna_count": 395,
-      "percentile": 65.3,
-      "total_cves": 13,
-      "recent_cves": 13,
+      "rank": 137,
+      "active_cna_count": 393,
+      "percentile": 65.4,
+      "total_cves": 2,
+      "recent_cves": 2,
       "is_active": true,
       "scores": {
         "overall_average_score": 80.0,
@@ -120,173 +342,35 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Vulnerabilities affecting the products, their security-relevant components, and functionality developed and maintained by companies within the EasyVista Group, including: <br/><br/><strong>OTRS</strong> - OTRS and features developed and maintained by OTRS GmbH; OTRS container distribution bundle, including container images customized, configured, or maintained by OTRS GmbH; OTRS SaaS and platform components developed and operated by OTRS GmbH; and security-relevant functionality and integrations developed and maintained by OTRS GmbH.<br/><br/><strong>EasyVista</strong> - EV Service Manager; EV Service Apps; EV Self Help; EV Observe; EV Digital Experience Monitoring; EV Reach; and EV Discovery.",
+      "scope": "Vulnerabilities discovered by or reported to cirosec researchers that are not in another CNA’s scope.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://otrs.com/overview-release-notes-security-advisories/security-advisories/"
+          "url": "https://cirosec.de/en/blog/#vulnerabilities"
         }
       ],
-      "officialCnaID": "CNA-2019-0015",
+      "officialCnaID": "CNA-2024-0027",
       "country": "Germany",
       "disclosurePolicy": [
         {
-          "label": "OTRS GmbH Policy",
-          "language": "",
-          "url": "https://otrs.com/vulnerability-disclosure-policy/"
-        },
-        {
-          "label": "EasyVista Policy",
-          "language": "",
-          "url": "https://www.easyvista.com/vulnerability-disclosure-policy/"
-        }
-      ]
-    },
-    {
-      "shortName": "ExtremeNetworks",
-      "detailFile": "ExtremeNetworks__CNA-2025-0026.json",
-      "organizationName": "Extreme Networks, Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 138,
-      "active_cna_count": 395,
-      "percentile": 65.3,
-      "total_cves": 3,
-      "recent_cves": 3,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 80.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities discovered in Extreme Networks, Inc.’s products and services.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://extreme-networks.my.site.com/ExtrSearch#q=cve&t=Knowledge&sort=relevancy&f:@sfrecordtypename=[Security_Advisory]"
-        }
-      ],
-      "officialCnaID": "CNA-2025-0026",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
           "label": "Policy",
-          "language": "",
-          "url": "https://www.extremenetworks.com/support/psirt"
+          "language": "German",
+          "url": "https://cirosec.de/cirosec-responsible-disclosure-policy/"
         }
       ]
     },
     {
-      "shortName": "Pydantic",
-      "detailFile": "Pydantic__CNA-2026-0088.json",
-      "organizationName": "Pydantic Services Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 138,
-      "active_cna_count": 395,
-      "percentile": 65.3,
-      "total_cves": 24,
-      "recent_cves": 24,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 80.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities in open-source projects maintained by Pydantic, including Pydantic, Pydantic AI, Monty, and httpx2.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://security.pydantic.dev/#advisory-location"
-        }
-      ],
-      "officialCnaID": "CNA-2026-0088",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://security.pydantic.dev/#disclosure-policy"
-        }
-      ]
-    },
-    {
-      "shortName": "Cyberwatch",
-      "detailFile": "Cyberwatch__CNA-2026-0098.json",
-      "organizationName": "Cyberwatch SAS",
+      "shortName": "hsi",
+      "detailFile": "hsi__CNA-2026-0053.json",
+      "organizationName": "Haverford Systems, Inc.",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor",
         "Researcher"
       ],
-      "rank": 138,
-      "active_cna_count": 395,
-      "percentile": 65.3,
-      "total_cves": 20,
-      "recent_cves": 20,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 80.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All Cyberwatch products, including end-of-life products, and vulnerabilities discovered by Cyberwatch, if the product is not in another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://security.cyberwatch.com/advisories/"
-        }
-      ],
-      "officialCnaID": "CNA-2026-0098",
-      "country": "France",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://security.cyberwatch.com/vulnerability-disclosure-policy/"
-        }
-      ]
-    },
-    {
-      "shortName": "securepoint",
-      "detailFile": "securepoint__CNA-2025-0005.json",
-      "organizationName": "Securepoint GmbH",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 138,
-      "active_cna_count": 395,
-      "percentile": 65.3,
+      "rank": 137,
+      "active_cna_count": 393,
+      "percentile": 65.4,
       "total_cves": 1,
       "recent_cves": 1,
       "is_active": true,
@@ -303,198 +387,20 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Securepoint GmbH issues only.",
+      "scope": "All products for Haverford Systems brands, PTZOptics and HuddleCamHD (supported products and end-of-life/end-of-service products), as well as vulnerabilities in third-party software discovered by Haverford Systems that are not in another CNA’s scope.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://wiki.securepoint.de/Advisory"
+          "url": "https://ptzoptics.com/known-vulnerabilities-and-fixes/"
         }
       ],
-      "officialCnaID": "CNA-2025-0005",
-      "country": "Germany",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.securepoint.de/disclosure-policy"
-        }
-      ]
-    },
-    {
-      "shortName": "schneider",
-      "detailFile": "schneider__CNA-2017-0009.json",
-      "organizationName": "Schneider Electric",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 138,
-      "active_cna_count": 395,
-      "percentile": 65.3,
-      "total_cves": 19,
-      "recent_cves": 19,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 80.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Products supported by Schneider Electric and its affiliates, including products branded Schneider Electric or any other brands owned or controlled by Schneider Electric (such as but not limited to APC, Eliwell, Proface, ProLeit, Lauritz Knudsen Electrical & Automation, etc.), excluding Aveva and RIB products.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.se.com/ww/en/work/support/cybersecurity/security-notifications.jsp"
-        }
-      ],
-      "officialCnaID": "CNA-2017-0009",
-      "country": "France",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.se.com/ww/en/work/support/cybersecurity/vulnerability-policy.jsp"
-        }
-      ]
-    },
-    {
-      "shortName": "Document_Fdn.",
-      "detailFile": "Document_Fdn.__CNA-2019-0002.json",
-      "organizationName": "Document Foundation, The",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 138,
-      "active_cna_count": 395,
-      "percentile": 65.3,
-      "total_cves": 45,
-      "recent_cves": 45,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 80.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Projects within The Document Foundation only, e.g., LibreOffice, LibreOffice Online; The Document Foundation discourages reporting denial of service bugs as security issues.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.libreoffice.org/security-info/"
-        }
-      ],
-      "officialCnaID": "CNA-2019-0002",
-      "country": "Germany",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.libreoffice.org/security/"
-        }
-      ]
-    },
-    {
-      "shortName": "rt-labs",
-      "detailFile": "rt-labs__CNA-2026-0075.json",
-      "organizationName": "RT-Labs AB",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 138,
-      "active_cna_count": 395,
-      "percentile": 65.3,
-      "total_cves": 42,
-      "recent_cves": 42,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 80.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All products of RT-Labs AB, excluding end-of-life-products; as well as vulnerabilities in third-party products used by RT-Labs AB that are not in the scope of another CNA.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://rt-labs.com/cyber-security/"
-        }
-      ],
-      "officialCnaID": "CNA-2026-0075",
-      "country": "Sweden",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://rt-labs.com/about-rt-labs/our-policies/#vulnerability_disclosure_policy"
-        }
-      ]
-    },
-    {
-      "shortName": "Arista",
-      "detailFile": "Arista__CNA-2021-0008.json",
-      "organizationName": "Arista Networks, Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 138,
-      "active_cna_count": 395,
-      "percentile": 65.3,
-      "total_cves": 123,
-      "recent_cves": 123,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 80.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All Arista products only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.arista.com/en/support/advisories-notices"
-        }
-      ],
-      "officialCnaID": "CNA-2021-0008",
+      "officialCnaID": "CNA-2026-0053",
       "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.arista.com/en/support/advisories-notices"
+          "url": "https://psirt.havsys.com/disclosure-policy.pdf"
         }
       ]
     },
@@ -506,9 +412,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 312,
-      "active_cna_count": 395,
-      "percentile": 21.3,
+      "rank": 310,
+      "active_cna_count": 393,
+      "percentile": 21.4,
       "total_cves": 871,
       "recent_cves": 871,
       "is_active": true,
@@ -550,9 +456,9 @@
       "cnaTypes": [
         "CERT"
       ],
-      "rank": 313,
-      "active_cna_count": 395,
-      "percentile": 21.0,
+      "rank": 311,
+      "active_cna_count": 393,
+      "percentile": 21.1,
       "total_cves": 162,
       "recent_cves": 162,
       "is_active": true,
@@ -596,9 +502,9 @@
         "Researcher",
         "Vendor"
       ],
-      "rank": 314,
-      "active_cna_count": 395,
-      "percentile": 20.8,
+      "rank": 312,
+      "active_cna_count": 393,
+      "percentile": 20.9,
       "total_cves": 36,
       "recent_cves": 36,
       "is_active": true,
@@ -644,9 +550,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 315,
-      "active_cna_count": 395,
-      "percentile": 20.5,
+      "rank": 313,
+      "active_cna_count": 393,
+      "percentile": 20.6,
       "total_cves": 76,
       "recent_cves": 76,
       "is_active": true,
@@ -688,9 +594,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 316,
-      "active_cna_count": 395,
-      "percentile": 20.3,
+      "rank": 314,
+      "active_cna_count": 393,
+      "percentile": 20.4,
       "total_cves": 68,
       "recent_cves": 68,
       "is_active": true,
@@ -733,9 +639,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 317,
-      "active_cna_count": 395,
-      "percentile": 20.0,
+      "rank": 315,
+      "active_cna_count": 393,
+      "percentile": 20.1,
       "total_cves": 193,
       "recent_cves": 193,
       "is_active": true,
@@ -777,17 +683,17 @@
       "cnaTypes": [
         "CERT"
       ],
-      "rank": 318,
-      "active_cna_count": 395,
-      "percentile": 19.7,
-      "total_cves": 101,
-      "recent_cves": 101,
+      "rank": 316,
+      "active_cna_count": 393,
+      "percentile": 19.8,
+      "total_cves": 100,
+      "recent_cves": 100,
       "is_active": true,
       "scores": {
         "overall_average_score": 79.65,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 97.03,
-        "software_identification": 0.99,
+        "root_cause_analysis": 97.0,
+        "software_identification": 1.0,
         "severity_and_impact": 100.0,
         "patchinfo": 0.0
       },
@@ -821,9 +727,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 319,
-      "active_cna_count": 395,
-      "percentile": 19.5,
+      "rank": 317,
+      "active_cna_count": 393,
+      "percentile": 19.6,
       "total_cves": 190,
       "recent_cves": 190,
       "is_active": true,
@@ -868,9 +774,9 @@
         "Researcher",
         "Vendor"
       ],
-      "rank": 320,
-      "active_cna_count": 395,
-      "percentile": 19.2,
+      "rank": 318,
+      "active_cna_count": 393,
+      "percentile": 19.3,
       "total_cves": 564,
       "recent_cves": 564,
       "is_active": true,
@@ -916,9 +822,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 321,
-      "active_cna_count": 395,
-      "percentile": 19.0,
+      "rank": 319,
+      "active_cna_count": 393,
+      "percentile": 19.1,
       "total_cves": 197,
       "recent_cves": 197,
       "is_active": true,
@@ -960,9 +866,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 322,
-      "active_cna_count": 395,
-      "percentile": 18.7,
+      "rank": 320,
+      "active_cna_count": 393,
+      "percentile": 18.8,
       "total_cves": 81,
       "recent_cves": 81,
       "is_active": true,
@@ -1004,19 +910,19 @@
       "cnaTypes": [
         "Open Source"
       ],
-      "rank": 323,
-      "active_cna_count": 395,
-      "percentile": 18.5,
-      "total_cves": 484,
-      "recent_cves": 484,
+      "rank": 321,
+      "active_cna_count": 393,
+      "percentile": 18.6,
+      "total_cves": 496,
+      "recent_cves": 496,
       "is_active": true,
       "scores": {
-        "overall_average_score": 79.24,
+        "overall_average_score": 79.13,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
-        "software_identification": 79.96,
+        "software_identification": 80.44,
         "severity_and_impact": 0.0,
-        "patchinfo": 62.4
+        "patchinfo": 60.89
       },
       "trend": {
         "direction": "steady",
@@ -1049,9 +955,9 @@
         "Vendor",
         "Researcher"
       ],
-      "rank": 324,
-      "active_cna_count": 395,
-      "percentile": 18.2,
+      "rank": 322,
+      "active_cna_count": 393,
+      "percentile": 18.3,
       "total_cves": 16,
       "recent_cves": 16,
       "is_active": true,
@@ -1093,9 +999,9 @@
       "cnaTypes": [
         "Researcher"
       ],
-      "rank": 325,
-      "active_cna_count": 395,
-      "percentile": 18.0,
+      "rank": 323,
+      "active_cna_count": 393,
+      "percentile": 18.1,
       "total_cves": 27,
       "recent_cves": 27,
       "is_active": true,
@@ -1138,9 +1044,9 @@
         "Vendor",
         "Researcher"
       ],
-      "rank": 326,
-      "active_cna_count": 395,
-      "percentile": 17.7,
+      "rank": 324,
+      "active_cna_count": 393,
+      "percentile": 17.8,
       "total_cves": 13,
       "recent_cves": 13,
       "is_active": true,
@@ -1182,9 +1088,9 @@
       "cnaTypes": [
         "Bug Bounty Provider"
       ],
-      "rank": 327,
-      "active_cna_count": 395,
-      "percentile": 17.5,
+      "rank": 325,
+      "active_cna_count": 393,
+      "percentile": 17.6,
       "total_cves": 245,
       "recent_cves": 245,
       "is_active": true,
@@ -1227,9 +1133,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 328,
-      "active_cna_count": 395,
-      "percentile": 17.2,
+      "rank": 326,
+      "active_cna_count": 393,
+      "percentile": 17.3,
       "total_cves": 735,
       "recent_cves": 735,
       "is_active": true,
@@ -1271,8 +1177,8 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 329,
-      "active_cna_count": 395,
+      "rank": 327,
+      "active_cna_count": 393,
       "percentile": 17.0,
       "total_cves": 47,
       "recent_cves": 47,
@@ -1315,9 +1221,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 330,
-      "active_cna_count": 395,
-      "percentile": 16.7,
+      "rank": 328,
+      "active_cna_count": 393,
+      "percentile": 16.8,
       "total_cves": 56,
       "recent_cves": 56,
       "is_active": true,
@@ -1359,8 +1265,8 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 331,
-      "active_cna_count": 395,
+      "rank": 329,
+      "active_cna_count": 393,
       "percentile": 16.5,
       "total_cves": 22,
       "recent_cves": 22,
@@ -1396,50 +1302,6 @@
       ]
     },
     {
-      "shortName": "GEN",
-      "detailFile": "GEN__CNA-2020-0016.json",
-      "organizationName": "Gen Digital Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 332,
-      "active_cna_count": 395,
-      "percentile": 16.2,
-      "total_cves": 7,
-      "recent_cves": 7,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 78.57,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 42.86,
-        "patchinfo": 71.43
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All Gen Digital products and websites.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.gendigital.com/us/en/contact-us/security-advisories/"
-        }
-      ],
-      "officialCnaID": "CNA-2020-0016",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.gendigital.com/us/en/contact-us/report-a-potential-security-vulnerability/"
-        }
-      ]
-    },
-    {
       "shortName": "GRAFANA",
       "detailFile": "GRAFANA__CNA-2022-0048.json",
       "organizationName": "Grafana Labs",
@@ -1448,9 +1310,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 332,
-      "active_cna_count": 395,
-      "percentile": 16.2,
+      "rank": 330,
+      "active_cna_count": 393,
+      "percentile": 16.3,
       "total_cves": 84,
       "recent_cves": 84,
       "is_active": true,
@@ -1486,6 +1348,50 @@
       ]
     },
     {
+      "shortName": "GEN",
+      "detailFile": "GEN__CNA-2020-0016.json",
+      "organizationName": "Gen Digital Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 330,
+      "active_cna_count": 393,
+      "percentile": 16.3,
+      "total_cves": 7,
+      "recent_cves": 7,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 78.57,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 42.86,
+        "patchinfo": 71.43
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "All Gen Digital products and websites.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.gendigital.com/us/en/contact-us/security-advisories/"
+        }
+      ],
+      "officialCnaID": "CNA-2020-0016",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.gendigital.com/us/en/contact-us/report-a-potential-security-vulnerability/"
+        }
+      ]
+    },
+    {
       "shortName": "wikimedia-foundation",
       "detailFile": "wikimedia-foundation__CNA-2024-0067.json",
       "organizationName": "The Wikimedia Foundation",
@@ -1493,9 +1399,9 @@
       "cnaTypes": [
         "Open Source"
       ],
-      "rank": 334,
-      "active_cna_count": 395,
-      "percentile": 15.7,
+      "rank": 332,
+      "active_cna_count": 393,
+      "percentile": 15.8,
       "total_cves": 227,
       "recent_cves": 227,
       "is_active": true,
@@ -1538,9 +1444,9 @@
         "Vendor",
         "Researcher"
       ],
-      "rank": 335,
-      "active_cna_count": 395,
-      "percentile": 15.4,
+      "rank": 333,
+      "active_cna_count": 393,
+      "percentile": 15.5,
       "total_cves": 9,
       "recent_cves": 9,
       "is_active": true,
@@ -1582,9 +1488,9 @@
       "cnaTypes": [
         "Open Source"
       ],
-      "rank": 336,
-      "active_cna_count": 395,
-      "percentile": 15.2,
+      "rank": 334,
+      "active_cna_count": 393,
+      "percentile": 15.3,
       "total_cves": 24,
       "recent_cves": 24,
       "is_active": true,
@@ -1619,50 +1525,6 @@
       ]
     },
     {
-      "shortName": "tlt_net",
-      "detailFile": "tlt_net__CNA-2024-0011.json",
-      "organizationName": "Teltonika Networks",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 336,
-      "active_cna_count": 395,
-      "percentile": 15.2,
-      "total_cves": 8,
-      "recent_cves": 8,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 78.12,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 87.5,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Teltonika Networks products and services only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://teltonika-networks.com/support/security-center"
-        }
-      ],
-      "officialCnaID": "CNA-2024-0011",
-      "country": "Lithuania",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://teltonika-networks.com/support/security-center"
-        }
-      ]
-    },
-    {
       "shortName": "sba-research",
       "detailFile": "sba-research__CNA-2024-0038.json",
       "organizationName": "SBA Research gGmbH",
@@ -1670,9 +1532,9 @@
       "cnaTypes": [
         "Researcher"
       ],
-      "rank": 336,
-      "active_cna_count": 395,
-      "percentile": 15.2,
+      "rank": 334,
+      "active_cna_count": 393,
+      "percentile": 15.3,
       "total_cves": 8,
       "recent_cves": 8,
       "is_active": true,
@@ -1707,6 +1569,50 @@
       ]
     },
     {
+      "shortName": "tlt_net",
+      "detailFile": "tlt_net__CNA-2024-0011.json",
+      "organizationName": "Teltonika Networks",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 334,
+      "active_cna_count": 393,
+      "percentile": 15.3,
+      "total_cves": 8,
+      "recent_cves": 8,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 78.12,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 87.5,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Teltonika Networks products and services only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://teltonika-networks.com/support/security-center"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0011",
+      "country": "Lithuania",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://teltonika-networks.com/support/security-center"
+        }
+      ]
+    },
+    {
       "shortName": "Honeywell",
       "detailFile": "Honeywell__CNA-2022-0046.json",
       "organizationName": "Honeywell International Inc.",
@@ -1714,9 +1620,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 339,
-      "active_cna_count": 395,
-      "percentile": 14.4,
+      "rank": 337,
+      "active_cna_count": 393,
+      "percentile": 14.5,
       "total_cves": 7,
       "recent_cves": 7,
       "is_active": true,
@@ -1755,50 +1661,6 @@
       ]
     },
     {
-      "shortName": "tibco",
-      "detailFile": "tibco__CNA-2017-0001.json",
-      "organizationName": "TIBCO Software Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 340,
-      "active_cna_count": 395,
-      "percentile": 14.2,
-      "total_cves": 5,
-      "recent_cves": 5,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 77.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 80.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "TIBCO issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.tibco.com/services/support/advisories"
-        }
-      ],
-      "officialCnaID": "CNA-2017-0001",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.tibco.com/security/vulnerability-disclosure-policy"
-        }
-      ]
-    },
-    {
       "shortName": "WindRiver",
       "detailFile": "WindRiver__CNA-2024-0039.json",
       "organizationName": "Wind River Systems Inc.",
@@ -1806,8 +1668,8 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 340,
-      "active_cna_count": 395,
+      "rank": 338,
+      "active_cna_count": 393,
       "percentile": 14.2,
       "total_cves": 5,
       "recent_cves": 5,
@@ -1843,6 +1705,50 @@
       ]
     },
     {
+      "shortName": "tibco",
+      "detailFile": "tibco__CNA-2017-0001.json",
+      "organizationName": "TIBCO Software Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 338,
+      "active_cna_count": 393,
+      "percentile": 14.2,
+      "total_cves": 5,
+      "recent_cves": 5,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 77.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 80.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "TIBCO issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.tibco.com/services/support/advisories"
+        }
+      ],
+      "officialCnaID": "CNA-2017-0001",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.tibco.com/security/vulnerability-disclosure-policy"
+        }
+      ]
+    },
+    {
       "shortName": "AMI",
       "detailFile": "AMI__CNA-2023-0031.json",
       "organizationName": "AMI",
@@ -1852,8 +1758,8 @@
         "Open Source",
         "Researcher"
       ],
-      "rank": 342,
-      "active_cna_count": 395,
+      "rank": 340,
+      "active_cna_count": 393,
       "percentile": 13.7,
       "total_cves": 34,
       "recent_cves": 34,
@@ -1897,9 +1803,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 343,
-      "active_cna_count": 395,
-      "percentile": 13.4,
+      "rank": 341,
+      "active_cna_count": 393,
+      "percentile": 13.5,
       "total_cves": 1730,
       "recent_cves": 1730,
       "is_active": true,
@@ -1942,8 +1848,8 @@
         "Open Source",
         "Vendor"
       ],
-      "rank": 344,
-      "active_cna_count": 395,
+      "rank": 342,
+      "active_cna_count": 393,
       "percentile": 13.2,
       "total_cves": 60,
       "recent_cves": 60,
@@ -1979,141 +1885,6 @@
       ]
     },
     {
-      "shortName": "Citrix",
-      "detailFile": "Citrix__CNA-2022-0003.json",
-      "organizationName": "Citrix Systems, Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 345,
-      "active_cna_count": 395,
-      "percentile": 12.9,
-      "total_cves": 12,
-      "recent_cves": 12,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 75.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 66.67,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Citrix issues only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://support.citrix.com/securitybulletins"
-        }
-      ],
-      "officialCnaID": "CNA-2022-0003",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.citrix.com/about/trust-center/vulnerability-process.html"
-        }
-      ]
-    },
-    {
-      "shortName": "systemd",
-      "detailFile": "systemd__CNA-2026-0040.json",
-      "organizationName": "The systemd project",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source"
-      ],
-      "rank": 345,
-      "active_cna_count": 395,
-      "percentile": 12.9,
-      "total_cves": 3,
-      "recent_cves": 3,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 75.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 66.67,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "All components from the systemd project, including systemd, udev, systemd-journald, systemd-resolved, systemd-boot, systemd-stub, mkosi, and other components maintained on <a href='https://github.com/systemd' target='_blank'>https://github.com/systemd</a>.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://github.com/systemd/systemd/security/advisories?state=published"
-        }
-      ],
-      "officialCnaID": "CNA-2026-0040",
-      "country": "Germany",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://github.com/systemd/systemd/security/policy"
-        }
-      ]
-    },
-    {
-      "shortName": "oracle",
-      "detailFile": "oracle__CNA-2008-0001.json",
-      "organizationName": "Oracle",
-      "cnaType": "Hosted Service",
-      "cnaTypes": [
-        "Hosted Service",
-        "Open Source",
-        "Vendor"
-      ],
-      "rank": 345,
-      "active_cna_count": 395,
-      "percentile": 12.9,
-      "total_cves": 4449,
-      "recent_cves": 4449,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 75.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 0.0,
-        "software_identification": 99.98,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Oracle supported version product issues only; CVE IDs will not be assigned for unsupported products or versions (Oracle will confirm support status and notify researcher).",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.oracle.com/security-alerts/"
-        }
-      ],
-      "officialCnaID": "CNA-2008-0001",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.oracle.com/corporate/security-practices/assurance/vulnerability/disclosure.html"
-        }
-      ]
-    },
-    {
       "shortName": "openssl",
       "detailFile": "openssl__CNA-2016-0019.json",
       "organizationName": "OpenSSL Software Foundation",
@@ -2122,9 +1893,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 345,
-      "active_cna_count": 395,
-      "percentile": 12.9,
+      "rank": 343,
+      "active_cna_count": 393,
+      "percentile": 13.0,
       "total_cves": 44,
       "recent_cves": 44,
       "is_active": true,
@@ -2166,9 +1937,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 345,
-      "active_cna_count": 395,
-      "percentile": 12.9,
+      "rank": 343,
+      "active_cna_count": 393,
+      "percentile": 13.0,
       "total_cves": 1,
       "recent_cves": 1,
       "is_active": true,
@@ -2208,6 +1979,52 @@
       ]
     },
     {
+      "shortName": "oracle",
+      "detailFile": "oracle__CNA-2008-0001.json",
+      "organizationName": "Oracle",
+      "cnaType": "Hosted Service",
+      "cnaTypes": [
+        "Hosted Service",
+        "Open Source",
+        "Vendor"
+      ],
+      "rank": 343,
+      "active_cna_count": 393,
+      "percentile": 13.0,
+      "total_cves": 4449,
+      "recent_cves": 4449,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 75.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 0.0,
+        "software_identification": 99.98,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Oracle supported version product issues only; CVE IDs will not be assigned for unsupported products or versions (Oracle will confirm support status and notify researcher).",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.oracle.com/security-alerts/"
+        }
+      ],
+      "officialCnaID": "CNA-2008-0001",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.oracle.com/corporate/security-practices/assurance/vulnerability/disclosure.html"
+        }
+      ]
+    },
+    {
       "shortName": "Spotfire",
       "detailFile": "Spotfire__CNA-2025-0021.json",
       "organizationName": "Spotfire",
@@ -2215,9 +2032,9 @@
       "cnaTypes": [
         "Vendor"
       ],
-      "rank": 345,
-      "active_cna_count": 395,
-      "percentile": 12.9,
+      "rank": 343,
+      "active_cna_count": 393,
+      "percentile": 13.0,
       "total_cves": 3,
       "recent_cves": 3,
       "is_active": true,
@@ -2248,6 +2065,185 @@
           "label": "Policy",
           "language": "",
           "url": "https://community.spotfire.com/security/"
+        }
+      ]
+    },
+    {
+      "shortName": "systemd",
+      "detailFile": "systemd__CNA-2026-0040.json",
+      "organizationName": "The systemd project",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 343,
+      "active_cna_count": 393,
+      "percentile": 13.0,
+      "total_cves": 3,
+      "recent_cves": 3,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 75.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 66.67,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "All components from the systemd project, including systemd, udev, systemd-journald, systemd-resolved, systemd-boot, systemd-stub, mkosi, and other components maintained on <a href='https://github.com/systemd' target='_blank'>https://github.com/systemd</a>.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://github.com/systemd/systemd/security/advisories?state=published"
+        }
+      ],
+      "officialCnaID": "CNA-2026-0040",
+      "country": "Germany",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://github.com/systemd/systemd/security/policy"
+        }
+      ]
+    },
+    {
+      "shortName": "Citrix",
+      "detailFile": "Citrix__CNA-2022-0003.json",
+      "organizationName": "Citrix Systems, Inc.",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor"
+      ],
+      "rank": 343,
+      "active_cna_count": 393,
+      "percentile": 13.0,
+      "total_cves": 12,
+      "recent_cves": 12,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 75.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 66.67,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Citrix issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://support.citrix.com/securitybulletins"
+        }
+      ],
+      "officialCnaID": "CNA-2022-0003",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.citrix.com/about/trust-center/vulnerability-process.html"
+        }
+      ]
+    },
+    {
+      "shortName": "Octopus",
+      "detailFile": "Octopus__CNA-2021-0017.json",
+      "organizationName": "Octopus Deploy",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 349,
+      "active_cna_count": 393,
+      "percentile": 11.5,
+      "total_cves": 33,
+      "recent_cves": 33,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 74.09,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 60.61,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "All Octopus Deploy products, as well as Octopus Deploy maintained projects hosted on <a href='https://github.com/OctopusDeploy' target='_blank'>https://github.com/OctopusDeploy</a>.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://advisories.octopus.com/"
+        }
+      ],
+      "officialCnaID": "CNA-2021-0017",
+      "country": "Australia",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://octopus.com/security/disclosure"
+        }
+      ]
+    },
+    {
+      "shortName": "vmware",
+      "detailFile": "vmware__CNA-2016-0025.json",
+      "organizationName": "VMware by Broadcom",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 350,
+      "active_cna_count": 393,
+      "percentile": 11.2,
+      "total_cves": 291,
+      "recent_cves": 291,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 73.83,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 65.98,
+        "software_identification": 0.69,
+        "severity_and_impact": 92.44,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "VMware, Spring, and Cloud Foundry issues only.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.broadcom.com/support/vmware-security-advisories"
+        }
+      ],
+      "officialCnaID": "CNA-2016-0025",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.broadcom.com/support/vmware-services/security-response"
         }
       ]
     }

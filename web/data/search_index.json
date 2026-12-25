@@ -10,7 +10,6 @@
     "ASR",
     "ASRG",
     "ASUS",
-    "ASUSTOR",
     "Absolute",
     "Acer",
     "Acronis",
@@ -209,7 +208,6 @@
     "SICK_AG",
     "SN",
     "SRA",
-    "STAR_Labs",
     "SailPoint",
     "Samsung_Mobile",
     "Secomea",
@@ -443,6 +441,6 @@
     "Uzbekistan",
     "n/a"
   ],
-  "totalCNAs": 395,
-  "generatedAt": "2026-12-24T18:07:59Z"
+  "totalCNAs": 393,
+  "generatedAt": "2026-12-25T00:12:56Z"
 }

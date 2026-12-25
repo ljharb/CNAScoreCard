@@ -85,34 +85,6 @@
       "analysis_days": 64
     },
     {
-      "cna_name": "CPANSec",
-      "total_improvement": 125.3475935828877,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "severity_and_impact": {
-          "first_period": 0.0,
-          "last_period": 0.0,
-          "improvement": 0.0
-        },
-        "software_identification": {
-          "first_period": 0.0,
-          "last_period": 100.0,
-          "improvement": 100.0
-        },
-        "patch_information": {
-          "first_period": 18.181818181818183,
-          "last_period": 43.52941176470588,
-          "improvement": 25.347593582887693
-        }
-      },
-      "total_cves_analyzed": 630,
-      "analysis_days": 177
-    },
-    {
       "cna_name": "DSF",
       "total_improvement": 124.7276688453159,
       "category_improvements": {
@@ -142,7 +114,7 @@
     },
     {
       "cna_name": "VulDB",
-      "total_improvement": 124.19028340080972,
+      "total_improvement": 124.01923076923077,
       "category_improvements": {
         "root_cause_analysis": {
           "first_period": 100.0,
@@ -161,11 +133,11 @@
         },
         "patch_information": {
           "first_period": 4.615384615384616,
-          "last_period": 33.421052631578945,
-          "improvement": 28.80566801619433
+          "last_period": 33.25,
+          "improvement": 28.634615384615383
         }
       },
-      "total_cves_analyzed": 13759,
+      "total_cves_analyzed": 13779,
       "analysis_days": 598
     },
     {
@@ -195,6 +167,34 @@
       },
       "total_cves_analyzed": 129,
       "analysis_days": 78
+    },
+    {
+      "cna_name": "CPANSec",
+      "total_improvement": 119.96251171508904,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "severity_and_impact": {
+          "first_period": 0.0,
+          "last_period": 0.0,
+          "improvement": 0.0
+        },
+        "software_identification": {
+          "first_period": 0.0,
+          "last_period": 100.0,
+          "improvement": 100.0
+        },
+        "patch_information": {
+          "first_period": 18.181818181818183,
+          "last_period": 38.14432989690722,
+          "improvement": 19.96251171508904
+        }
+      },
+      "total_cves_analyzed": 642,
+      "analysis_days": 177
     },
     {
       "cna_name": "ibm",
@@ -254,34 +254,34 @@
     },
     {
       "cna_name": "mitre",
-      "total_improvement": 113.46646185355867,
+      "total_improvement": 112.44959677419357,
       "category_improvements": {
         "root_cause_analysis": {
           "first_period": 70.96774193548386,
-          "last_period": 88.8888888888889,
-          "improvement": 17.921146953405042
+          "last_period": 89.0625,
+          "improvement": 18.094758064516142
         },
         "severity_and_impact": {
           "first_period": 41.93548387096774,
-          "last_period": 88.8888888888889,
-          "improvement": 46.95340501792116
+          "last_period": 89.0625,
+          "improvement": 47.12701612903226
         },
         "software_identification": {
           "first_period": 38.70967741935484,
-          "last_period": 58.73015873015872,
-          "improvement": 20.02048131080388
+          "last_period": 57.8125,
+          "improvement": 19.10282258064516
         },
         "patch_information": {
           "first_period": 0.0,
-          "last_period": 28.57142857142857,
-          "improvement": 28.57142857142857
+          "last_period": 28.125,
+          "improvement": 28.125
         }
       },
-      "total_cves_analyzed": 7558,
+      "total_cves_analyzed": 7559,
       "analysis_days": 557
     }
   ],
-  "generated_at": "2026-12-24T18:07:58.382074",
+  "generated_at": "2026-12-25T00:12:55.016629",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10

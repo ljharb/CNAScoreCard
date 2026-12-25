@@ -1,12 +1,5 @@
 {
   "daily_trends": {
-    "2026-06-27": {
-      "root_cause_analysis": 100.0,
-      "severity_and_impact": 71.88,
-      "software_identification": 0.0,
-      "patch_information": 3.12,
-      "total_cves": 32
-    },
     "2026-06-28": {
       "root_cause_analysis": 100.0,
       "severity_and_impact": 100.0,
@@ -582,11 +575,11 @@
       "total_cves": 1029
     },
     "2026-09-18": {
-      "root_cause_analysis": 96.61,
-      "severity_and_impact": 92.63,
-      "software_identification": 42.83,
-      "patch_information": 27.09,
-      "total_cves": 502
+      "root_cause_analysis": 96.6,
+      "severity_and_impact": 92.6,
+      "software_identification": 42.6,
+      "patch_information": 27.2,
+      "total_cves": 500
     },
     "2026-09-19": {
       "root_cause_analysis": 100.0,
@@ -1122,10 +1115,10 @@
     },
     "2026-12-04": {
       "root_cause_analysis": 99.53,
-      "severity_and_impact": 92.15,
-      "software_identification": 47.25,
-      "patch_information": 24.33,
-      "total_cves": 637
+      "severity_and_impact": 92.14,
+      "software_identification": 47.17,
+      "patch_information": 24.21,
+      "total_cves": 636
     },
     "2026-12-05": {
       "root_cause_analysis": 88.13,
@@ -1261,28 +1254,27 @@
       "total_cves": 729
     },
     "2026-12-24": {
-      "root_cause_analysis": 99.53,
-      "severity_and_impact": 94.86,
-      "software_identification": 47.66,
-      "patch_information": 34.58,
-      "total_cves": 214
+      "root_cause_analysis": 99.65,
+      "severity_and_impact": 91.87,
+      "software_identification": 58.3,
+      "patch_information": 31.45,
+      "total_cves": 283
+    },
+    "2026-12-25": {
+      "root_cause_analysis": null,
+      "severity_and_impact": null,
+      "software_identification": null,
+      "patch_information": null,
+      "total_cves": 0
     }
   },
   "rolling_trends": {
-    "2026-06-27": null,
     "2026-06-28": null,
     "2026-06-29": null,
     "2026-06-30": null,
     "2026-07-01": null,
     "2026-07-02": null,
-    "2026-07-03": {
-      "root_cause_analysis": 90.11,
-      "severity_and_impact": 74.73,
-      "software_identification": 34.31,
-      "patch_information": 20.87,
-      "total_cves": 1757,
-      "days_in_average": 7
-    },
+    "2026-07-03": null,
     "2026-07-04": {
       "root_cause_analysis": 89.1,
       "severity_and_impact": 78.34,
@@ -1894,57 +1886,57 @@
     "2026-09-18": {
       "root_cause_analysis": 72.59,
       "severity_and_impact": 74.28,
-      "software_identification": 55.14,
-      "patch_information": 14.77,
-      "total_cves": 4792,
+      "software_identification": 55.11,
+      "patch_information": 14.78,
+      "total_cves": 4790,
       "days_in_average": 7
     },
     "2026-09-19": {
       "root_cause_analysis": 72.59,
       "severity_and_impact": 76.56,
-      "software_identification": 51.94,
-      "patch_information": 14.92,
-      "total_cves": 4801,
+      "software_identification": 51.9,
+      "patch_information": 14.94,
+      "total_cves": 4799,
       "days_in_average": 7
     },
     "2026-09-20": {
       "root_cause_analysis": 72.59,
       "severity_and_impact": 74.84,
-      "software_identification": 50.55,
-      "patch_information": 13.71,
-      "total_cves": 4777,
+      "software_identification": 50.51,
+      "patch_information": 13.72,
+      "total_cves": 4775,
       "days_in_average": 7
     },
     "2026-09-21": {
       "root_cause_analysis": 75.39,
-      "severity_and_impact": 78.66,
-      "software_identification": 50.23,
-      "patch_information": 13.76,
-      "total_cves": 4314,
+      "severity_and_impact": 78.65,
+      "software_identification": 50.2,
+      "patch_information": 13.77,
+      "total_cves": 4312,
       "days_in_average": 7
     },
     "2026-09-22": {
       "root_cause_analysis": 83.22,
-      "severity_and_impact": 79.98,
-      "software_identification": 45.76,
-      "patch_information": 16.91,
-      "total_cves": 3345,
+      "severity_and_impact": 79.97,
+      "software_identification": 45.73,
+      "patch_information": 16.93,
+      "total_cves": 3343,
       "days_in_average": 7
     },
     "2026-09-23": {
       "root_cause_analysis": 88.01,
       "severity_and_impact": 80.98,
-      "software_identification": 42.6,
-      "patch_information": 17.47,
-      "total_cves": 2946,
+      "software_identification": 42.56,
+      "patch_information": 17.48,
+      "total_cves": 2944,
       "days_in_average": 7
     },
     "2026-09-24": {
       "root_cause_analysis": 89.27,
       "severity_and_impact": 81.73,
-      "software_identification": 41.41,
-      "patch_information": 17.53,
-      "total_cves": 2469,
+      "software_identification": 41.37,
+      "patch_information": 17.55,
+      "total_cves": 2467,
       "days_in_average": 7
     },
     "2026-09-25": {
@@ -2509,58 +2501,58 @@
     },
     "2026-12-04": {
       "root_cause_analysis": 77.55,
-      "severity_and_impact": 76.82,
-      "software_identification": 66.54,
-      "patch_information": 28.79,
-      "total_cves": 5145,
+      "severity_and_impact": 76.81,
+      "software_identification": 66.53,
+      "patch_information": 28.78,
+      "total_cves": 5144,
       "days_in_average": 7
     },
     "2026-12-05": {
       "root_cause_analysis": 75.86,
       "severity_and_impact": 75.99,
-      "software_identification": 58.82,
-      "patch_information": 21.25,
-      "total_cves": 5610,
+      "software_identification": 58.81,
+      "patch_information": 21.23,
+      "total_cves": 5609,
       "days_in_average": 7
     },
     "2026-12-06": {
       "root_cause_analysis": 75.78,
       "severity_and_impact": 77.32,
-      "software_identification": 55.53,
-      "patch_information": 18.01,
-      "total_cves": 5640,
+      "software_identification": 55.52,
+      "patch_information": 17.99,
+      "total_cves": 5639,
       "days_in_average": 7
     },
     "2026-12-07": {
       "root_cause_analysis": 80.3,
       "severity_and_impact": 80.13,
-      "software_identification": 51.6,
-      "patch_information": 19.05,
-      "total_cves": 4837,
+      "software_identification": 51.59,
+      "patch_information": 19.03,
+      "total_cves": 4836,
       "days_in_average": 7
     },
     "2026-12-08": {
       "root_cause_analysis": 82.17,
       "severity_and_impact": 80.4,
-      "software_identification": 54.56,
-      "patch_information": 24.14,
-      "total_cves": 6968,
+      "software_identification": 54.55,
+      "patch_information": 24.12,
+      "total_cves": 6967,
       "days_in_average": 7
     },
     "2026-12-09": {
       "root_cause_analysis": 83.4,
       "severity_and_impact": 75.51,
-      "software_identification": 52.51,
-      "patch_information": 23.36,
-      "total_cves": 7317,
+      "software_identification": 52.5,
+      "patch_information": 23.35,
+      "total_cves": 7316,
       "days_in_average": 7
     },
     "2026-12-10": {
       "root_cause_analysis": 89.72,
       "severity_and_impact": 80.33,
-      "software_identification": 47.5,
-      "patch_information": 24.88,
-      "total_cves": 6906,
+      "software_identification": 47.49,
+      "patch_information": 24.86,
+      "total_cves": 6905,
       "days_in_average": 7
     },
     "2026-12-11": {
@@ -2668,18 +2660,26 @@
       "days_in_average": 7
     },
     "2026-12-24": {
-      "root_cause_analysis": 92.36,
-      "severity_and_impact": 84.37,
-      "software_identification": 53.88,
-      "patch_information": 31.57,
-      "total_cves": 4065,
+      "root_cause_analysis": 92.38,
+      "severity_and_impact": 83.94,
+      "software_identification": 55.4,
+      "patch_information": 31.12,
+      "total_cves": 4134,
       "days_in_average": 7
+    },
+    "2026-12-25": {
+      "root_cause_analysis": 91.8,
+      "severity_and_impact": 82.32,
+      "software_identification": 58.05,
+      "patch_information": 30.84,
+      "total_cves": 3503,
+      "days_in_average": 6
     }
   },
   "analysis_period": {
-    "start_date": "2026-06-27",
-    "end_date": "2026-12-24",
+    "start_date": "2026-06-28",
+    "end_date": "2026-12-25",
     "total_days": 180
   },
-  "generated_at": "2026-12-24T18:07:39.976784"
+  "generated_at": "2026-12-25T00:12:45.356190"
 }
