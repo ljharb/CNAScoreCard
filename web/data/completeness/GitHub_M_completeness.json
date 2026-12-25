@@ -110,7 +110,7 @@
   {
     "field": "containers.adp",
     "percent": 99.3,
-    "cve_count": 7660,
+    "cve_count": 7663,
     "total_cves": 7716,
     "importance": "Medium",
     "description": "",

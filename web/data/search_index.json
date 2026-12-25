@@ -10,6 +10,7 @@
     "ASR",
     "ASRG",
     "ASUS",
+    "ASUSTOR",
     "Absolute",
     "Acer",
     "Acronis",
@@ -215,7 +216,6 @@
     "Securifera",
     "Semtech",
     "Silabs",
-    "Snow",
     "SoftIron",
     "Softing",
     "SolarWinds",
@@ -442,5 +442,5 @@
     "n/a"
   ],
   "totalCNAs": 393,
-  "generatedAt": "2026-12-25T00:12:56Z"
+  "generatedAt": "2026-12-25T06:10:25Z"
 }
