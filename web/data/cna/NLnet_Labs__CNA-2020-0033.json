@@ -68,46 +68,7 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-56416",
-      "assigningCna": "NLnet_Labs",
-      "datePublished": "2026-07-22",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-56444",
-      "assigningCna": "NLnet_Labs",
-      "datePublished": "2026-07-22",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-96405",
-      "assigningCna": "NLnet_Labs",
-      "datePublished": "2026-10-21",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-78227",
+      "cveId": "CVE-2026-85501",
       "assigningCna": "NLnet_Labs",
       "datePublished": "2026-09-16",
       "totalCveScore": 80,
@@ -120,9 +81,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-134918",
+      "cveId": "CVE-2026-109140",
       "assigningCna": "NLnet_Labs",
-      "datePublished": "2026-12-09",
+      "datePublished": "2026-11-02",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -133,9 +94,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-134909",
+      "cveId": "CVE-2026-109142",
       "assigningCna": "NLnet_Labs",
-      "datePublished": "2026-12-09",
+      "datePublished": "2026-11-02",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -146,9 +107,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-134904",
+      "cveId": "CVE-2026-109141",
       "assigningCna": "NLnet_Labs",
-      "datePublished": "2026-12-09",
+      "datePublished": "2026-11-02",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -159,9 +120,22 @@
       }
     },
     {
-      "cveId": "CVE-2026-134912",
+      "cveId": "CVE-2026-109125",
       "assigningCna": "NLnet_Labs",
-      "datePublished": "2026-12-09",
+      "datePublished": "2026-10-21",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-35501",
+      "assigningCna": "NLnet_Labs",
+      "datePublished": "2026-10-21",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -276,7 +250,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-85501",
+      "cveId": "CVE-2026-78227",
       "assigningCna": "NLnet_Labs",
       "datePublished": "2026-09-16",
       "totalCveScore": 80,
@@ -289,9 +263,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-109140",
+      "cveId": "CVE-2026-134918",
       "assigningCna": "NLnet_Labs",
-      "datePublished": "2026-11-02",
+      "datePublished": "2026-12-09",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -302,9 +276,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-109142",
+      "cveId": "CVE-2026-134909",
       "assigningCna": "NLnet_Labs",
-      "datePublished": "2026-11-02",
+      "datePublished": "2026-12-09",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -315,9 +289,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-109141",
+      "cveId": "CVE-2026-134904",
       "assigningCna": "NLnet_Labs",
-      "datePublished": "2026-11-02",
+      "datePublished": "2026-12-09",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -328,9 +302,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-109125",
+      "cveId": "CVE-2026-134912",
       "assigningCna": "NLnet_Labs",
-      "datePublished": "2026-10-21",
+      "datePublished": "2026-12-09",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -341,7 +315,33 @@
       }
     },
     {
-      "cveId": "CVE-2026-35501",
+      "cveId": "CVE-2026-56416",
+      "assigningCna": "NLnet_Labs",
+      "datePublished": "2026-07-22",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-56444",
+      "assigningCna": "NLnet_Labs",
+      "datePublished": "2026-07-22",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-96405",
       "assigningCna": "NLnet_Labs",
       "datePublished": "2026-10-21",
       "totalCveScore": 80,

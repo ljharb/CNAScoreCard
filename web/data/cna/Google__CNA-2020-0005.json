@@ -65,9 +65,9 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-10032",
+      "cveId": "CVE-2026-83530",
       "assigningCna": "Google",
-      "datePublished": "2026-08-04",
+      "datePublished": "2026-09-09",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -78,9 +78,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-15432",
+      "cveId": "CVE-2026-103090",
       "assigningCna": "Google",
-      "datePublished": "2026-07-21",
+      "datePublished": "2026-10-21",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -91,35 +91,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-15829",
+      "cveId": "CVE-2026-103091",
       "assigningCna": "Google",
-      "datePublished": "2026-07-21",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-96812",
-      "assigningCna": "Google",
-      "datePublished": "2026-09-25",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-95702",
-      "assigningCna": "Google",
-      "datePublished": "2026-10-09",
+      "datePublished": "2026-10-19",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -169,9 +143,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-83530",
+      "cveId": "CVE-2026-95702",
       "assigningCna": "Google",
-      "datePublished": "2026-09-09",
+      "datePublished": "2026-10-09",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -182,9 +156,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-103090",
+      "cveId": "CVE-2026-10032",
       "assigningCna": "Google",
-      "datePublished": "2026-10-21",
+      "datePublished": "2026-08-04",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -195,9 +169,35 @@
       }
     },
     {
-      "cveId": "CVE-2026-103091",
+      "cveId": "CVE-2026-15432",
       "assigningCna": "Google",
-      "datePublished": "2026-10-19",
+      "datePublished": "2026-07-21",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-15829",
+      "assigningCna": "Google",
+      "datePublished": "2026-07-21",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-96812",
+      "assigningCna": "Google",
+      "datePublished": "2026-09-25",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
