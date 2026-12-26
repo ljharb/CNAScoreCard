@@ -33,9 +33,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 111,
+  "rank": 109,
   "active_cna_count": 393,
-  "percentile": 72.0,
+  "percentile": 72.5,
   "cna_scoring": [
     {
       "total_cves": 28,

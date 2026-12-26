@@ -8,7 +8,6 @@
     "AMI",
     "AMZN",
     "ASR",
-    "ASRG",
     "ASUS",
     "ASUSTOR",
     "Absolute",
@@ -216,6 +215,7 @@
     "Securifera",
     "Semtech",
     "Silabs",
+    "Snow",
     "SoftIron",
     "Softing",
     "SolarWinds",
@@ -442,5 +442,5 @@
     "n/a"
   ],
   "totalCNAs": 393,
-  "generatedAt": "2026-12-25T18:09:17Z"
+  "generatedAt": "2026-12-26T00:13:46Z"
 }
