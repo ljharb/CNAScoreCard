@@ -113,34 +113,6 @@
       "analysis_days": 12
     },
     {
-      "cna_name": "VulDB",
-      "total_improvement": 122.20487433358721,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "severity_and_impact": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "software_identification": {
-          "first_period": 4.615384615384616,
-          "last_period": 100.0,
-          "improvement": 95.38461538461539
-        },
-        "patch_information": {
-          "first_period": 4.615384615384616,
-          "last_period": 31.435643564356436,
-          "improvement": 26.82025894897182
-        }
-      },
-      "total_cves_analyzed": 13825,
-      "analysis_days": 599
-    },
-    {
       "cna_name": "Fluid Attacks",
       "total_improvement": 121.81818181818181,
       "category_improvements": {
@@ -167,6 +139,34 @@
       },
       "total_cves_analyzed": 129,
       "analysis_days": 78
+    },
+    {
+      "cna_name": "VulDB",
+      "total_improvement": 121.40989929290765,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "severity_and_impact": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "software_identification": {
+          "first_period": 4.615384615384616,
+          "last_period": 100.0,
+          "improvement": 95.38461538461539
+        },
+        "patch_information": {
+          "first_period": 4.615384615384616,
+          "last_period": 30.64066852367688,
+          "improvement": 26.025283908292263
+        }
+      },
+      "total_cves_analyzed": 13826,
+      "analysis_days": 600
     },
     {
       "cna_name": "CPANSec",
@@ -281,7 +281,7 @@
       "analysis_days": 98
     }
   ],
-  "generated_at": "2026-12-26T06:10:48.032861",
+  "generated_at": "2026-12-26T12:08:53.204146",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10
