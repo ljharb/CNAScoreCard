@@ -35,8 +35,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 137,
-  "active_cna_count": 391,
-  "percentile": 65.2,
+  "active_cna_count": 393,
+  "percentile": 65.4,
   "cna_scoring": [
     {
       "total_cves": 321,
@@ -762,19 +762,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-100164",
-      "assigningCna": "TR-CERT",
-      "datePublished": "2026-10-27",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-89279",
       "assigningCna": "TR-CERT",
       "datePublished": "2026-10-13",
@@ -1168,6 +1155,19 @@
       "cveId": "CVE-2026-80464",
       "assigningCna": "TR-CERT",
       "datePublished": "2026-10-02",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-100164",
+      "assigningCna": "TR-CERT",
+      "datePublished": "2026-10-27",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

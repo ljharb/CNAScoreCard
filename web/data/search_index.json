@@ -9,6 +9,7 @@
     "AMZN",
     "ASR",
     "ASUS",
+    "ASUSTOR",
     "Absolute",
     "Acer",
     "Acronis",
@@ -206,6 +207,7 @@
     "SEC-VLab",
     "SICK_AG",
     "SN",
+    "SNOW",
     "SRA",
     "SailPoint",
     "Samsung_Mobile",
@@ -439,6 +441,6 @@
     "Uzbekistan",
     "n/a"
   ],
-  "totalCNAs": 391,
-  "generatedAt": "2026-12-27T12:08:51Z"
+  "totalCNAs": 393,
+  "generatedAt": "2026-12-27T18:08:18Z"
 }

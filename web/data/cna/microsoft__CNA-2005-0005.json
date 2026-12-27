@@ -34,7 +34,7 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 1,
-  "active_cna_count": 391,
+  "active_cna_count": 393,
   "percentile": 100.0,
   "cna_scoring": [
     {
@@ -3076,32 +3076,6 @@
     },
     {
       "cveId": "CVE-2026-71349",
-      "assigningCna": "microsoft",
-      "datePublished": "2026-09-08",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-71336",
-      "assigningCna": "microsoft",
-      "datePublished": "2026-09-08",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-71353",
       "assigningCna": "microsoft",
       "datePublished": "2026-09-08",
       "totalCveScore": 100,
@@ -10342,9 +10316,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-100212",
+      "cveId": "CVE-2026-71336",
       "assigningCna": "microsoft",
-      "datePublished": "2026-10-13",
+      "datePublished": "2026-09-08",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -10355,35 +10329,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-100209",
+      "cveId": "CVE-2026-71353",
       "assigningCna": "microsoft",
-      "datePublished": "2026-10-13",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-100217",
-      "assigningCna": "microsoft",
-      "datePublished": "2026-10-13",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-100208",
-      "assigningCna": "microsoft",
-      "datePublished": "2026-09-25",
+      "datePublished": "2026-09-08",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -11086,6 +11034,58 @@
       "cveId": "CVE-2026-40422",
       "assigningCna": "microsoft",
       "datePublished": "2026-07-14",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-100212",
+      "assigningCna": "microsoft",
+      "datePublished": "2026-10-13",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-100209",
+      "assigningCna": "microsoft",
+      "datePublished": "2026-10-13",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-100217",
+      "assigningCna": "microsoft",
+      "datePublished": "2026-10-13",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-100208",
+      "assigningCna": "microsoft",
+      "datePublished": "2026-09-25",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
