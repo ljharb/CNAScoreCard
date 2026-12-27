@@ -170,7 +170,7 @@
     },
     {
       "cna_name": "VulDB",
-      "total_improvement": 119.48544698544698,
+      "total_improvement": 118.66891728960695,
       "category_improvements": {
         "root_cause_analysis": {
           "first_period": 100.0,
@@ -189,11 +189,11 @@
         },
         "patch_information": {
           "first_period": 4.615384615384616,
-          "last_period": 28.716216216216218,
-          "improvement": 24.1008316008316
+          "last_period": 27.89968652037618,
+          "improvement": 23.284301904991562
         }
       },
-      "total_cves_analyzed": 13848,
+      "total_cves_analyzed": 13871,
       "analysis_days": 601
     },
     {
@@ -281,7 +281,7 @@
       "analysis_days": 560
     }
   ],
-  "generated_at": "2026-12-27T06:09:43.165631",
+  "generated_at": "2026-12-27T12:08:50.049301",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10
