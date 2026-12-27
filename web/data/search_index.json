@@ -9,6 +9,7 @@
     "AMZN",
     "ASR",
     "ASUS",
+    "ASUSTOR",
     "Absolute",
     "Acer",
     "Acronis",
@@ -439,6 +440,6 @@
     "Uzbekistan",
     "n/a"
   ],
-  "totalCNAs": 391,
-  "generatedAt": "2026-12-27T00:14:01Z"
+  "totalCNAs": 392,
+  "generatedAt": "2026-12-27T06:09:44Z"
 }
