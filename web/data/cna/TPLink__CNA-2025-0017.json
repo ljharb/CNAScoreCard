@@ -34,9 +34,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 69,
+  "rank": 68,
   "active_cna_count": 392,
-  "percentile": 82.7,
+  "percentile": 82.9,
   "cna_scoring": [
     {
       "total_cves": 106,
@@ -60,9 +60,9 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-17252",
+      "cveId": "CVE-2026-78577",
       "assigningCna": "TPLink",
-      "datePublished": "2026-08-21",
+      "datePublished": "2026-10-01",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -73,9 +73,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-17251",
+      "cveId": "CVE-2026-78541",
       "assigningCna": "TPLink",
-      "datePublished": "2026-08-21",
+      "datePublished": "2026-08-24",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -86,9 +86,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-17250",
+      "cveId": "CVE-2026-78578",
       "assigningCna": "TPLink",
-      "datePublished": "2026-08-21",
+      "datePublished": "2026-10-01",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -99,22 +99,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-17176",
+      "cveId": "CVE-2026-5040",
       "assigningCna": "TPLink",
-      "datePublished": "2026-09-10",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-85384",
-      "assigningCna": "TPLink",
-      "datePublished": "2026-09-08",
+      "datePublished": "2026-07-14",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -125,9 +112,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-85785",
+      "cveId": "CVE-2026-13230",
       "assigningCna": "TPLink",
-      "datePublished": "2026-12-03",
+      "datePublished": "2026-07-15",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -138,20 +125,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-109683",
-      "assigningCna": "TPLink",
-      "datePublished": "2026-11-06",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-109506",
+      "cveId": "CVE-2026-107795",
       "assigningCna": "TPLink",
       "datePublished": "2026-10-14",
       "totalCveScore": 90,
@@ -164,22 +138,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-104945",
+      "cveId": "CVE-2026-89052",
       "assigningCna": "TPLink",
-      "datePublished": "2026-10-06",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-104944",
-      "assigningCna": "TPLink",
-      "datePublished": "2026-10-06",
+      "datePublished": "2026-10-21",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -424,9 +385,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-78577",
+      "cveId": "CVE-2026-17252",
       "assigningCna": "TPLink",
-      "datePublished": "2026-10-01",
+      "datePublished": "2026-08-21",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -437,9 +398,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-78541",
+      "cveId": "CVE-2026-17251",
       "assigningCna": "TPLink",
-      "datePublished": "2026-08-24",
+      "datePublished": "2026-08-21",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -450,9 +411,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-78578",
+      "cveId": "CVE-2026-17250",
       "assigningCna": "TPLink",
-      "datePublished": "2026-10-01",
+      "datePublished": "2026-08-21",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -463,9 +424,22 @@
       }
     },
     {
-      "cveId": "CVE-2026-5040",
+      "cveId": "CVE-2026-17176",
       "assigningCna": "TPLink",
-      "datePublished": "2026-07-14",
+      "datePublished": "2026-09-10",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-85384",
+      "assigningCna": "TPLink",
+      "datePublished": "2026-09-08",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -476,9 +450,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-13230",
+      "cveId": "CVE-2026-85785",
       "assigningCna": "TPLink",
-      "datePublished": "2026-07-15",
+      "datePublished": "2026-12-03",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -489,7 +463,20 @@
       }
     },
     {
-      "cveId": "CVE-2026-107795",
+      "cveId": "CVE-2026-109683",
+      "assigningCna": "TPLink",
+      "datePublished": "2026-11-06",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-109506",
       "assigningCna": "TPLink",
       "datePublished": "2026-10-14",
       "totalCveScore": 90,
@@ -502,9 +489,22 @@
       }
     },
     {
-      "cveId": "CVE-2026-89052",
+      "cveId": "CVE-2026-104945",
       "assigningCna": "TPLink",
-      "datePublished": "2026-10-21",
+      "datePublished": "2026-10-06",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-104944",
+      "assigningCna": "TPLink",
+      "datePublished": "2026-10-06",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

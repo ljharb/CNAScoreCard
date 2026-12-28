@@ -57,34 +57,6 @@
       "analysis_days": 27
     },
     {
-      "cna_name": "CPANSec",
-      "total_improvement": 134.87940630797772,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "severity_and_impact": {
-          "first_period": 0.0,
-          "last_period": 0.0,
-          "improvement": 0.0
-        },
-        "software_identification": {
-          "first_period": 0.0,
-          "last_period": 100.0,
-          "improvement": 100.0
-        },
-        "patch_information": {
-          "first_period": 18.181818181818183,
-          "last_period": 53.06122448979591,
-          "improvement": 34.87940630797773
-        }
-      },
-      "total_cves_analyzed": 662,
-      "analysis_days": 178
-    },
-    {
       "cna_name": "suse",
       "total_improvement": 133.19327731092437,
       "category_improvements": {
@@ -111,6 +83,62 @@
       },
       "total_cves_analyzed": 192,
       "analysis_days": 64
+    },
+    {
+      "cna_name": "CPANSec",
+      "total_improvement": 129.54545454545453,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "severity_and_impact": {
+          "first_period": 0.0,
+          "last_period": 0.0,
+          "improvement": 0.0
+        },
+        "software_identification": {
+          "first_period": 0.0,
+          "last_period": 100.0,
+          "improvement": 100.0
+        },
+        "patch_information": {
+          "first_period": 18.181818181818183,
+          "last_period": 47.72727272727273,
+          "improvement": 29.545454545454543
+        }
+      },
+      "total_cves_analyzed": 663,
+      "analysis_days": 179
+    },
+    {
+      "cna_name": "VulDB",
+      "total_improvement": 124.78682607714865,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 100.0,
+          "last_period": 99.70674486803517,
+          "improvement": -0.2932551319648269
+        },
+        "severity_and_impact": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "software_identification": {
+          "first_period": 4.615384615384616,
+          "last_period": 100.0,
+          "improvement": 95.38461538461539
+        },
+        "patch_information": {
+          "first_period": 4.615384615384616,
+          "last_period": 34.3108504398827,
+          "improvement": 29.695465824498083
+        }
+      },
+      "total_cves_analyzed": 13942,
+      "analysis_days": 602
     },
     {
       "cna_name": "DSF",
@@ -141,34 +169,6 @@
       "analysis_days": 12
     },
     {
-      "cna_name": "VulDB",
-      "total_improvement": 122.6304295074011,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 99.68454258675078,
-          "improvement": -0.31545741324922005
-        },
-        "severity_and_impact": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "software_identification": {
-          "first_period": 4.615384615384616,
-          "last_period": 100.0,
-          "improvement": 95.38461538461539
-        },
-        "patch_information": {
-          "first_period": 4.615384615384616,
-          "last_period": 32.17665615141956,
-          "improvement": 27.56127153603494
-        }
-      },
-      "total_cves_analyzed": 13918,
-      "analysis_days": 602
-    },
-    {
       "cna_name": "Fluid Attacks",
       "total_improvement": 121.81818181818181,
       "category_improvements": {
@@ -195,6 +195,34 @@
       },
       "total_cves_analyzed": 129,
       "analysis_days": 78
+    },
+    {
+      "cna_name": "mitre",
+      "total_improvement": 121.66953952228515,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 70.96774193548386,
+          "last_period": 96.18320610687022,
+          "improvement": 25.21546417138636
+        },
+        "severity_and_impact": {
+          "first_period": 41.93548387096774,
+          "last_period": 96.18320610687022,
+          "improvement": 54.24772223590248
+        },
+        "software_identification": {
+          "first_period": 38.70967741935484,
+          "last_period": 51.14503816793893,
+          "improvement": 12.435360748584088
+        },
+        "patch_information": {
+          "first_period": 0.0,
+          "last_period": 29.770992366412212,
+          "improvement": 29.770992366412212
+        }
+      },
+      "total_cves_analyzed": 7658,
+      "analysis_days": 561
     },
     {
       "cna_name": "ibm",
@@ -251,37 +279,9 @@
       },
       "total_cves_analyzed": 424,
       "analysis_days": 98
-    },
-    {
-      "cna_name": "mitre",
-      "total_improvement": 113.14900153609834,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 70.96774193548386,
-          "last_period": 95.23809523809524,
-          "improvement": 24.270353302611383
-        },
-        "severity_and_impact": {
-          "first_period": 41.93548387096774,
-          "last_period": 95.23809523809524,
-          "improvement": 53.302611367127504
-        },
-        "software_identification": {
-          "first_period": 38.70967741935484,
-          "last_period": 48.57142857142856,
-          "improvement": 9.861751152073722
-        },
-        "patch_information": {
-          "first_period": 0.0,
-          "last_period": 25.71428571428572,
-          "improvement": 25.71428571428572
-        }
-      },
-      "total_cves_analyzed": 7630,
-      "analysis_days": 560
     }
   ],
-  "generated_at": "2026-12-28T00:13:44.238826",
+  "generated_at": "2026-12-28T06:11:50.281742",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10
