@@ -273,8 +273,8 @@
   },
   {
     "field": "containers.cna.exploits",
-    "percent": 4.8,
-    "unique_cnas": 19,
+    "percent": 5.0,
+    "unique_cnas": 20,
     "importance": "Medium",
     "description": "Exploit information",
     "cna_scorecard_category": null

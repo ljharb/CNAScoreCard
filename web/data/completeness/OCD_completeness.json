@@ -189,6 +189,15 @@
     "cna_scorecard_category": null
   },
   {
+    "field": "references.advisory",
+    "percent": 100.0,
+    "cve_count": 3,
+    "total_cves": 3,
+    "importance": "Medium",
+    "description": "",
+    "cna_scorecard_category": null
+  },
+  {
     "field": "containers.cna.datePublic",
     "percent": 66.7,
     "cve_count": 2,
@@ -207,16 +216,16 @@
     "cna_scorecard_category": null
   },
   {
-    "field": "references.advisory",
-    "percent": 66.7,
-    "cve_count": 2,
+    "field": "affected.repo",
+    "percent": 33.3,
+    "cve_count": 1,
     "total_cves": 3,
     "importance": "Medium",
     "description": "",
     "cna_scorecard_category": null
   },
   {
-    "field": "affected.repo",
+    "field": "containers.cna.exploits",
     "percent": 33.3,
     "cve_count": 1,
     "total_cves": 3,
@@ -298,15 +307,6 @@
   },
   {
     "field": "containers.cna.dateAssigned",
-    "percent": 0.0,
-    "cve_count": 0,
-    "total_cves": 3,
-    "importance": "Medium",
-    "description": "",
-    "cna_scorecard_category": null
-  },
-  {
-    "field": "containers.cna.exploits",
     "percent": 0.0,
     "cve_count": 0,
     "total_cves": 3,
