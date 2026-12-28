@@ -172,8 +172,8 @@
   },
   {
     "field": "containers.adp",
-    "percent": 95.2,
-    "cve_count": 4672,
+    "percent": 97.4,
+    "cve_count": 4780,
     "total_cves": 4906,
     "importance": "Medium",
     "description": "",
@@ -191,7 +191,7 @@
   {
     "field": "containers.cna.tags",
     "percent": 37.1,
-    "cve_count": 1820,
+    "cve_count": 1819,
     "total_cves": 4906,
     "importance": "Medium",
     "description": "",

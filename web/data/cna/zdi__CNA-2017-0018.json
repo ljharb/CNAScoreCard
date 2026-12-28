@@ -35,8 +35,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 137,
-  "active_cna_count": 391,
-  "percentile": 65.2,
+  "active_cna_count": 392,
+  "percentile": 65.3,
   "cna_scoring": [
     {
       "total_cves": 290,
@@ -1529,6 +1529,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-122044",
+      "assigningCna": "zdi",
+      "datePublished": "2026-11-12",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-131817",
       "assigningCna": "zdi",
       "datePublished": "2026-11-25",
@@ -1870,19 +1883,6 @@
       "cveId": "CVE-2026-131816",
       "assigningCna": "zdi",
       "datePublished": "2026-11-25",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-122044",
-      "assigningCna": "zdi",
-      "datePublished": "2026-11-12",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
