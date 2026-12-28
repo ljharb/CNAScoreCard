@@ -34,8 +34,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 115,
-  "active_cna_count": 393,
-  "percentile": 71.0,
+  "active_cna_count": 392,
+  "percentile": 70.9,
   "cna_scoring": [
     {
       "total_cves": 37,
@@ -59,9 +59,9 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-13341",
+      "cveId": "CVE-2026-17578",
       "assigningCna": "Kong",
-      "datePublished": "2026-07-03",
+      "datePublished": "2026-08-05",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -72,9 +72,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-92558",
+      "cveId": "CVE-2026-122034",
       "assigningCna": "Kong",
-      "datePublished": "2026-11-10",
+      "datePublished": "2026-12-16",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -85,9 +85,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-92442",
+      "cveId": "CVE-2026-122035",
       "assigningCna": "Kong",
-      "datePublished": "2026-11-10",
+      "datePublished": "2026-12-16",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -98,9 +98,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-92545",
+      "cveId": "CVE-2026-122002",
       "assigningCna": "Kong",
-      "datePublished": "2026-11-10",
+      "datePublished": "2026-12-16",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -111,61 +111,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-92441",
+      "cveId": "CVE-2026-122036",
       "assigningCna": "Kong",
-      "datePublished": "2026-11-10",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-92544",
-      "assigningCna": "Kong",
-      "datePublished": "2026-11-10",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-92439",
-      "assigningCna": "Kong",
-      "datePublished": "2026-11-10",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-92440",
-      "assigningCna": "Kong",
-      "datePublished": "2026-11-30",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-92443",
-      "assigningCna": "Kong",
-      "datePublished": "2026-11-10",
+      "datePublished": "2026-12-16",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -280,9 +228,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-17578",
+      "cveId": "CVE-2026-13341",
       "assigningCna": "Kong",
-      "datePublished": "2026-08-05",
+      "datePublished": "2026-07-03",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -293,9 +241,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-122034",
+      "cveId": "CVE-2026-92558",
       "assigningCna": "Kong",
-      "datePublished": "2026-12-16",
+      "datePublished": "2026-11-10",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -306,9 +254,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-122035",
+      "cveId": "CVE-2026-92442",
       "assigningCna": "Kong",
-      "datePublished": "2026-12-16",
+      "datePublished": "2026-11-10",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -319,9 +267,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-122002",
+      "cveId": "CVE-2026-92545",
       "assigningCna": "Kong",
-      "datePublished": "2026-12-16",
+      "datePublished": "2026-11-10",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -332,9 +280,61 @@
       }
     },
     {
-      "cveId": "CVE-2026-122036",
+      "cveId": "CVE-2026-92441",
       "assigningCna": "Kong",
-      "datePublished": "2026-12-16",
+      "datePublished": "2026-11-10",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-92544",
+      "assigningCna": "Kong",
+      "datePublished": "2026-11-10",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-92439",
+      "assigningCna": "Kong",
+      "datePublished": "2026-11-10",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-92440",
+      "assigningCna": "Kong",
+      "datePublished": "2026-11-30",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-92443",
+      "assigningCna": "Kong",
+      "datePublished": "2026-11-10",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

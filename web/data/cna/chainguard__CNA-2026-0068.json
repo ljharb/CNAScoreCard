@@ -37,8 +37,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 108,
-  "active_cna_count": 393,
-  "percentile": 72.8,
+  "active_cna_count": 392,
+  "percentile": 72.7,
   "cna_scoring": [
     {
       "total_cves": 16,
@@ -62,9 +62,22 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-147385",
+      "cveId": "CVE-2026-122268",
       "assigningCna": "chainguard",
-      "datePublished": "2026-12-09",
+      "datePublished": "2026-12-15",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-122267",
+      "assigningCna": "chainguard",
+      "datePublished": "2026-11-05",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -88,22 +101,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-122268",
+      "cveId": "CVE-2026-147385",
       "assigningCna": "chainguard",
-      "datePublished": "2026-12-15",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-122267",
-      "assigningCna": "chainguard",
-      "datePublished": "2026-11-05",
+      "datePublished": "2026-12-09",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
