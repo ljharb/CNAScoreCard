@@ -95,51 +95,6 @@
       ]
     },
     {
-      "shortName": "Wiz",
-      "detailFile": "Wiz__CNA-2024-0057.json",
-      "organizationName": "Wiz, Inc.",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Researcher"
-      ],
-      "rank": 26,
-      "active_cna_count": 393,
-      "percentile": 93.6,
-      "total_cves": 1,
-      "recent_cves": 1,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 90.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 0.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 100.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities identified in Wiz products, and vulnerabilities discovered by, or reported to, Wiz that are not in another CNA’s scope.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.wiz.io/security-advisories"
-        }
-      ],
-      "officialCnaID": "CNA-2024-0057",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.wiz.io/security-disclosures"
-        }
-      ]
-    },
-    {
       "shortName": "Tigera",
       "detailFile": "Tigera__CNA-2019-0011.json",
       "organizationName": "Tigera, Inc.",
@@ -185,9 +140,9 @@
       ]
     },
     {
-      "shortName": "WatchGuard",
-      "detailFile": "WatchGuard__CNA-2023-0013.json",
-      "organizationName": "WatchGuard Technologies, Inc.",
+      "shortName": "Semtech",
+      "detailFile": "Semtech__CNA-2020-0015.json",
+      "organizationName": "Semtech Corporation",
       "cnaType": "Vendor",
       "cnaTypes": [
         "Vendor"
@@ -195,8 +150,8 @@
       "rank": 26,
       "active_cna_count": 393,
       "percentile": 93.6,
-      "total_cves": 188,
-      "recent_cves": 188,
+      "total_cves": 4,
+      "recent_cves": 4,
       "is_active": true,
       "scores": {
         "overall_average_score": 90.0,
@@ -211,30 +166,31 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Vulnerabilities in all WatchGuard products and products of WatchGuard subsidiaries.",
+      "scope": "All Semtech products (including Sierra Wireless products) only.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.watchguard.com/wgrd-psirt/advisories"
+          "url": "https://www.semtech.com/company/security/security-bulletins"
         }
       ],
-      "officialCnaID": "CNA-2023-0013",
-      "country": "USA",
+      "officialCnaID": "CNA-2020-0015",
+      "country": "Canada",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.watchguard.com/wgrd-psirt/responsible-disclosure-policy"
+          "url": "https://www.semtech.com/company/security/report-vulnerability"
         }
       ]
     },
     {
-      "shortName": "wibu",
-      "detailFile": "wibu__CNA-2026-0058.json",
-      "organizationName": "WIBU-SYSTEMS AG",
+      "shortName": "Tcpdump",
+      "detailFile": "Tcpdump__CNA-2020-0003.json",
+      "organizationName": "Tcpdump Group",
       "cnaType": "Vendor",
       "cnaTypes": [
-        "Vendor"
+        "Vendor",
+        "Open Source"
       ],
       "rank": 26,
       "active_cna_count": 393,
@@ -246,6 +202,50 @@
         "overall_average_score": 90.0,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 100.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Tcpdump and libpcap only. Vulnerabilities in other software will be considered on a case-by-case basis only, if the software is closely related to packet capture and analysis, and is not in the scope of another CNA.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.tcpdump.org/public-cve-list.txt"
+        }
+      ],
+      "officialCnaID": "CNA-2020-0003",
+      "country": "Canada",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.tcpdump.org/security.html"
+        }
+      ]
+    },
+    {
+      "shortName": "Hackrate",
+      "detailFile": "Hackrate__CNA-2026-0001.json",
+      "organizationName": "Hackrate Kft.",
+      "cnaType": "Bug Bounty Provider",
+      "cnaTypes": [
+        "Bug Bounty Provider"
+      ],
+      "rank": 26,
+      "active_cna_count": 393,
+      "percentile": 93.6,
+      "total_cves": 12,
+      "recent_cves": 12,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 90.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
         "software_identification": 100.0,
         "severity_and_impact": 100.0,
         "patchinfo": 0.0
@@ -255,20 +255,20 @@
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "WIBU-SYSTEMS products only.",
+      "scope": "Vulnerabilities that are discovered, validated, and coordinated through the Hackrate Ethical Hacking Platform, including: software, web applications, APIs, and cloud services; vulnerabilities validated and triaged by our internal security team; and findings disclosed under our coordination that are not in another CNA’s scope.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://www.wibu.com/support/security-advisories.html"
+          "url": "https://www.hckrt.com/hacktivity"
         }
       ],
-      "officialCnaID": "CNA-2026-0058",
-      "country": "Germany",
+      "officialCnaID": "CNA-2026-0001",
+      "country": "Hungary",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.wibu.com/.well-known/WIBU-SYSTEMS_Vulnerability_Disclosure_Policy.pdf"
+          "url": "https://hckrt.com/vdp/disclosure-guidelines"
         }
       ]
     },
@@ -361,6 +361,52 @@
       ]
     },
     {
+      "shortName": "suse",
+      "detailFile": "suse__CNA-2014-0003.json",
+      "organizationName": "SUSE",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source",
+        "Researcher"
+      ],
+      "rank": 59,
+      "active_cna_count": 393,
+      "percentile": 85.2,
+      "total_cves": 128,
+      "recent_cves": 128,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 89.77,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 96.88,
+        "software_identification": 57.81,
+        "severity_and_impact": 100.0,
+        "patchinfo": 44.53
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "SUSE and Rancher specific security issues, and vulnerabilities discovered by SUSE that are not covered by the scope of another CNA.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://www.suse.com/support/update/"
+        }
+      ],
+      "officialCnaID": "CNA-2014-0003",
+      "country": "USA",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.suse.com/support/security/"
+        }
+      ]
+    },
+    {
       "shortName": "zephyr",
       "detailFile": "zephyr__CNA-2017-0032.json",
       "organizationName": "Zephyr Project",
@@ -369,9 +415,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 59,
+      "rank": 60,
       "active_cna_count": 393,
-      "percentile": 85.2,
+      "percentile": 85.0,
       "total_cves": 333,
       "recent_cves": 333,
       "is_active": true,
@@ -413,9 +459,9 @@
       "cnaTypes": [
         "Open Source"
       ],
-      "rank": 60,
+      "rank": 61,
       "active_cna_count": 393,
-      "percentile": 85.0,
+      "percentile": 84.7,
       "total_cves": 30,
       "recent_cves": 30,
       "is_active": true,
@@ -458,9 +504,9 @@
         "Vendor",
         "Open Source"
       ],
-      "rank": 61,
+      "rank": 62,
       "active_cna_count": 393,
-      "percentile": 84.7,
+      "percentile": 84.5,
       "total_cves": 155,
       "recent_cves": 155,
       "is_active": true,
@@ -503,52 +549,6 @@
           "label": "Policy",
           "language": "",
           "url": "https://symfony.com/security"
-        }
-      ]
-    },
-    {
-      "shortName": "suse",
-      "detailFile": "suse__CNA-2014-0003.json",
-      "organizationName": "SUSE",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor",
-        "Open Source",
-        "Researcher"
-      ],
-      "rank": 61,
-      "active_cna_count": 393,
-      "percentile": 84.7,
-      "total_cves": 128,
-      "recent_cves": 128,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 89.61,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 96.88,
-        "software_identification": 56.25,
-        "severity_and_impact": 100.0,
-        "patchinfo": 44.53
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "SUSE and Rancher specific security issues, and vulnerabilities discovered by SUSE that are not covered by the scope of another CNA.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.suse.com/support/update/"
-        }
-      ],
-      "officialCnaID": "CNA-2014-0003",
-      "country": "USA",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.suse.com/support/security/"
         }
       ]
     },
@@ -653,15 +653,15 @@
       "rank": 65,
       "active_cna_count": 393,
       "percentile": 83.7,
-      "total_cves": 1640,
-      "recent_cves": 1640,
+      "total_cves": 1642,
+      "recent_cves": 1642,
       "is_active": true,
       "scores": {
         "overall_average_score": 89.4,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 99.15,
         "software_identification": 96.77,
-        "severity_and_impact": 98.41,
+        "severity_and_impact": 98.42,
         "patchinfo": 0.85
       },
       "trend": {
@@ -1242,16 +1242,16 @@
       "rank": 78,
       "active_cna_count": 393,
       "percentile": 80.4,
-      "total_cves": 296,
-      "recent_cves": 296,
+      "total_cves": 305,
+      "recent_cves": 305,
       "is_active": true,
       "scores": {
-        "overall_average_score": 87.8,
+        "overall_average_score": 87.9,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
-        "software_identification": 63.85,
+        "software_identification": 65.25,
         "severity_and_impact": 100.0,
-        "patchinfo": 14.19
+        "patchinfo": 13.77
       },
       "trend": {
         "direction": "steady",
@@ -1842,135 +1842,53 @@
       ]
     },
     {
-      "shortName": "PSF",
-      "detailFile": "PSF__CNA-2023-0053.json",
-      "organizationName": "Python Software Foundation",
-      "cnaType": "Vendor",
+      "shortName": "PingIdentity",
+      "detailFile": "PingIdentity__CNA-2021-0042.json",
+      "organizationName": "Ping Identity Corporation",
+      "cnaType": "Hosted Service",
       "cnaTypes": [
-        "Vendor",
-        "Open Source"
+        "Hosted Service",
+        "Researcher",
+        "Bug Bounty Provider"
       ],
       "rank": 91,
       "active_cna_count": 393,
       "percentile": 77.1,
-      "total_cves": 27,
-      "recent_cves": 27,
+      "total_cves": 8,
+      "recent_cves": 8,
       "is_active": true,
       "scores": {
         "overall_average_score": 85.0,
         "foundational_completeness": 100.0,
-        "root_cause_analysis": 66.67,
-        "software_identification": 0.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 12.5,
         "severity_and_impact": 100.0,
-        "patchinfo": 100.0
+        "patchinfo": 37.5
       },
       "trend": {
         "direction": "steady",
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "Only supported and end-of-life Python versions available at <a href='https://python.org/downloads' target='_blank'>https://python.org/downloads</a> and pip versions available at <a href='https://pypi.org/project/pip' target='_blank'>https://pypi.org/project/pip</a>, Pallets projects available at <a href='https://github.com/pallets' target='_blank'>https://github.com/pallets</a> (such as Flask, Jinja, Click, MarkupSafe, Werkzeug, and ItsDangerous), and excluding distributions of Python, pip, and Pallets projects maintained by third-party redistributors.",
+      "scope": "All Ping Identity and ForgeRock products (supported products and end-of-life/end-of-service products), as well as vulnerabilities in third-party software discovered by Ping Identity or ForgeRock that are not in another CNA’s scope.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://mail.python.org/archives/list/security-announce@python.org/latest"
+          "url": "https://docs.pingidentity.com/pingam/latest/release-notes/security-advisories.html"
         }
       ],
-      "officialCnaID": "CNA-2023-0053",
+      "officialCnaID": "CNA-2021-0042",
       "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.python.org/cve-numbering-authority/"
-        }
-      ]
-    },
-    {
-      "shortName": "Pentraze",
-      "detailFile": "Pentraze__CNA-2024-0002.json",
-      "organizationName": "Pentraze Cybersecurity",
-      "cnaType": "Researcher",
-      "cnaTypes": [
-        "Researcher"
-      ],
-      "rank": 91,
-      "active_cna_count": 393,
-      "percentile": 77.1,
-      "total_cves": 2,
-      "recent_cves": 2,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 50.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 0.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Vulnerabilities in third-party software discovered by Pentraze Cybersecurity that are not in another CNA’s scope.",
-      "advisories": [
+          "url": "https://www.pingidentity.com/en/company/security-at-ping-identity.html"
+        },
         {
-          "label": "Advisories",
-          "url": "https://pentraze.com/vulnerability-reports/"
-        }
-      ],
-      "officialCnaID": "CNA-2024-0002",
-      "country": "Dominican Republic",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
+          "label": "Ping Identity PGP Keys",
           "language": "",
-          "url": "https://pentraze.com/vulnerability-disclosure-policy/"
-        }
-      ]
-    },
-    {
-      "shortName": "Danfoss",
-      "detailFile": "Danfoss__CNA-2025-0010.json",
-      "organizationName": "Danfoss",
-      "cnaType": "Vendor",
-      "cnaTypes": [
-        "Vendor"
-      ],
-      "rank": 91,
-      "active_cna_count": 393,
-      "percentile": 77.1,
-      "total_cves": 4,
-      "recent_cves": 4,
-      "is_active": true,
-      "scores": {
-        "overall_average_score": 85.0,
-        "foundational_completeness": 100.0,
-        "root_cause_analysis": 100.0,
-        "software_identification": 25.0,
-        "severity_and_impact": 100.0,
-        "patchinfo": 25.0
-      },
-      "trend": {
-        "direction": "steady",
-        "description": "No significant change",
-        "monthly_data": []
-      },
-      "scope": "Danfoss products only.",
-      "advisories": [
-        {
-          "label": "Advisories",
-          "url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/"
-        }
-      ],
-      "officialCnaID": "CNA-2025-0010",
-      "country": "Denmark",
-      "disclosurePolicy": [
-        {
-          "label": "Policy",
-          "language": "",
-          "url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/"
+          "url": "https://www.pingidentity.com/.well-known/security.txt"
         }
       ]
     },
@@ -2022,6 +1940,50 @@
       ]
     },
     {
+      "shortName": "Pentraze",
+      "detailFile": "Pentraze__CNA-2024-0002.json",
+      "organizationName": "Pentraze Cybersecurity",
+      "cnaType": "Researcher",
+      "cnaTypes": [
+        "Researcher"
+      ],
+      "rank": 91,
+      "active_cna_count": 393,
+      "percentile": 77.1,
+      "total_cves": 2,
+      "recent_cves": 2,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 100.0,
+        "software_identification": 50.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 0.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Vulnerabilities in third-party software discovered by Pentraze Cybersecurity that are not in another CNA’s scope.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://pentraze.com/vulnerability-reports/"
+        }
+      ],
+      "officialCnaID": "CNA-2024-0002",
+      "country": "Dominican Republic",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://pentraze.com/vulnerability-disclosure-policy/"
+        }
+      ]
+    },
+    {
       "shortName": "HeroDevs",
       "detailFile": "HeroDevs__CNA-2024-0041.json",
       "organizationName": "HeroDevs",
@@ -2068,53 +2030,91 @@
       ]
     },
     {
-      "shortName": "PingIdentity",
-      "detailFile": "PingIdentity__CNA-2021-0042.json",
-      "organizationName": "Ping Identity Corporation",
-      "cnaType": "Hosted Service",
+      "shortName": "Danfoss",
+      "detailFile": "Danfoss__CNA-2025-0010.json",
+      "organizationName": "Danfoss",
+      "cnaType": "Vendor",
       "cnaTypes": [
-        "Hosted Service",
-        "Researcher",
-        "Bug Bounty Provider"
+        "Vendor"
       ],
       "rank": 91,
       "active_cna_count": 393,
       "percentile": 77.1,
-      "total_cves": 8,
-      "recent_cves": 8,
+      "total_cves": 4,
+      "recent_cves": 4,
       "is_active": true,
       "scores": {
         "overall_average_score": 85.0,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
-        "software_identification": 12.5,
+        "software_identification": 25.0,
         "severity_and_impact": 100.0,
-        "patchinfo": 37.5
+        "patchinfo": 25.0
       },
       "trend": {
         "direction": "steady",
         "description": "No significant change",
         "monthly_data": []
       },
-      "scope": "All Ping Identity and ForgeRock products (supported products and end-of-life/end-of-service products), as well as vulnerabilities in third-party software discovered by Ping Identity or ForgeRock that are not in another CNA’s scope.",
+      "scope": "Danfoss products only.",
       "advisories": [
         {
           "label": "Advisories",
-          "url": "https://docs.pingidentity.com/pingam/latest/release-notes/security-advisories.html"
+          "url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/danfoss-security-advisories/"
         }
       ],
-      "officialCnaID": "CNA-2021-0042",
+      "officialCnaID": "CNA-2025-0010",
+      "country": "Denmark",
+      "disclosurePolicy": [
+        {
+          "label": "Policy",
+          "language": "",
+          "url": "https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/vulnerability-disclosure-policy/"
+        }
+      ]
+    },
+    {
+      "shortName": "PSF",
+      "detailFile": "PSF__CNA-2023-0053.json",
+      "organizationName": "Python Software Foundation",
+      "cnaType": "Vendor",
+      "cnaTypes": [
+        "Vendor",
+        "Open Source"
+      ],
+      "rank": 91,
+      "active_cna_count": 393,
+      "percentile": 77.1,
+      "total_cves": 27,
+      "recent_cves": 27,
+      "is_active": true,
+      "scores": {
+        "overall_average_score": 85.0,
+        "foundational_completeness": 100.0,
+        "root_cause_analysis": 66.67,
+        "software_identification": 0.0,
+        "severity_and_impact": 100.0,
+        "patchinfo": 100.0
+      },
+      "trend": {
+        "direction": "steady",
+        "description": "No significant change",
+        "monthly_data": []
+      },
+      "scope": "Only supported and end-of-life Python versions available at <a href='https://python.org/downloads' target='_blank'>https://python.org/downloads</a> and pip versions available at <a href='https://pypi.org/project/pip' target='_blank'>https://pypi.org/project/pip</a>, Pallets projects available at <a href='https://github.com/pallets' target='_blank'>https://github.com/pallets</a> (such as Flask, Jinja, Click, MarkupSafe, Werkzeug, and ItsDangerous), and excluding distributions of Python, pip, and Pallets projects maintained by third-party redistributors.",
+      "advisories": [
+        {
+          "label": "Advisories",
+          "url": "https://mail.python.org/archives/list/security-announce@python.org/latest"
+        }
+      ],
+      "officialCnaID": "CNA-2023-0053",
       "country": "USA",
       "disclosurePolicy": [
         {
           "label": "Policy",
           "language": "",
-          "url": "https://www.pingidentity.com/en/company/security-at-ping-identity.html"
-        },
-        {
-          "label": "Ping Identity PGP Keys",
-          "language": "",
-          "url": "https://www.pingidentity.com/.well-known/security.txt"
+          "url": "https://www.python.org/cve-numbering-authority/"
         }
       ]
     },
@@ -2174,14 +2174,14 @@
       "rank": 98,
       "active_cna_count": 393,
       "percentile": 75.3,
-      "total_cves": 421,
-      "recent_cves": 421,
+      "total_cves": 422,
+      "recent_cves": 422,
       "is_active": true,
       "scores": {
-        "overall_average_score": 84.58,
+        "overall_average_score": 84.57,
         "foundational_completeness": 100.0,
         "root_cause_analysis": 100.0,
-        "software_identification": 45.84,
+        "software_identification": 45.73,
         "severity_and_impact": 100.0,
         "patchinfo": 0.0
       },
