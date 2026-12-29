@@ -41,9 +41,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 130,
+  "rank": 131,
   "active_cna_count": 393,
-  "percentile": 67.2,
+  "percentile": 66.9,
   "cna_scoring": [
     {
       "total_cves": 117,
@@ -66,6 +66,32 @@
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-147165",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-12-10",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-147166",
+      "assigningCna": "ENISA",
+      "datePublished": "2026-12-10",
+      "totalCveScore": 90,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
     {
       "cveId": "CVE-2026-89309",
       "assigningCna": "ENISA",
@@ -122,32 +148,6 @@
       "cveId": "CVE-2026-11946",
       "assigningCna": "ENISA",
       "datePublished": "2026-07-02",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-147165",
-      "assigningCna": "ENISA",
-      "datePublished": "2026-12-10",
-      "totalCveScore": 90,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-147166",
-      "assigningCna": "ENISA",
-      "datePublished": "2026-12-10",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

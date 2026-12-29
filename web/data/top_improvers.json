@@ -281,7 +281,7 @@
       "analysis_days": 208
     }
   ],
-  "generated_at": "2026-12-29T06:10:25.090774",
+  "generated_at": "2026-12-29T12:08:25.505422",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10

@@ -39,9 +39,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 137,
+  "rank": 139,
   "active_cna_count": 393,
-  "percentile": 65.4,
+  "percentile": 64.9,
   "cna_scoring": [
     {
       "total_cves": 12,
@@ -117,32 +117,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-88260",
-      "assigningCna": "FSI",
-      "datePublished": "2026-09-11",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-88262",
-      "assigningCna": "FSI",
-      "datePublished": "2026-09-15",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-157207",
       "assigningCna": "FSI",
       "datePublished": "2026-12-28",
@@ -185,6 +159,32 @@
       "cveId": "CVE-2026-157205",
       "assigningCna": "FSI",
       "datePublished": "2026-12-28",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-88260",
+      "assigningCna": "FSI",
+      "datePublished": "2026-09-11",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-88262",
+      "assigningCna": "FSI",
+      "datePublished": "2026-09-15",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
