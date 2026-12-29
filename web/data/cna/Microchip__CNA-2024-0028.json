@@ -34,8 +34,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 137,
-  "active_cna_count": 392,
-  "percentile": 65.3,
+  "active_cna_count": 393,
+  "percentile": 65.4,
   "cna_scoring": [
     {
       "total_cves": 11,
@@ -59,9 +59,9 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-86569",
+      "cveId": "CVE-2026-89172",
       "assigningCna": "Microchip",
-      "datePublished": "2026-12-16",
+      "datePublished": "2026-09-12",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -72,7 +72,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-86568",
+      "cveId": "CVE-2026-152184",
       "assigningCna": "Microchip",
       "datePublished": "2026-12-16",
       "totalCveScore": 80,
@@ -98,20 +98,7 @@
       }
     },
     {
-      "cveId": "CVE-2026-152184",
-      "assigningCna": "Microchip",
-      "datePublished": "2026-12-16",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-8332",
+      "cveId": "CVE-2026-8331",
       "assigningCna": "Microchip",
       "datePublished": "2026-11-12",
       "totalCveScore": 80,
@@ -124,7 +111,20 @@
       }
     },
     {
-      "cveId": "CVE-2026-8331",
+      "cveId": "CVE-2026-8333",
+      "assigningCna": "Microchip",
+      "datePublished": "2026-11-12",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-8332",
       "assigningCna": "Microchip",
       "datePublished": "2026-11-12",
       "totalCveScore": 80,
@@ -150,19 +150,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-8333",
-      "assigningCna": "Microchip",
-      "datePublished": "2026-11-12",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-18349",
       "assigningCna": "Microchip",
       "datePublished": "2026-08-24",
@@ -176,9 +163,22 @@
       }
     },
     {
-      "cveId": "CVE-2026-89172",
+      "cveId": "CVE-2026-86569",
       "assigningCna": "Microchip",
-      "datePublished": "2026-09-12",
+      "datePublished": "2026-12-16",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-86568",
+      "assigningCna": "Microchip",
+      "datePublished": "2026-12-16",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
