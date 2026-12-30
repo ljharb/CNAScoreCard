@@ -207,7 +207,6 @@
     "SEC-VLab",
     "SICK_AG",
     "SN",
-    "SNOW",
     "SRA",
     "SailPoint",
     "Samsung_Mobile",
@@ -216,6 +215,7 @@
     "Securifera",
     "Semtech",
     "Silabs",
+    "Snow",
     "SoftIron",
     "Softing",
     "SolarWinds",
@@ -443,5 +443,5 @@
     "n/a"
   ],
   "totalCNAs": 394,
-  "generatedAt": "2026-12-30T12:09:53Z"
+  "generatedAt": "2026-12-30T18:09:01Z"
 }
