@@ -86,7 +86,7 @@
     },
     {
       "cna_name": "mitre",
-      "total_improvement": 139.56356736242884,
+      "total_improvement": 138.503375843961,
       "category_improvements": {
         "root_cause_analysis": {
           "first_period": 70.96774193548386,
@@ -100,16 +100,16 @@
         },
         "software_identification": {
           "first_period": 38.70967741935484,
-          "last_period": 69.41176470588235,
-          "improvement": 30.702087286527508
+          "last_period": 68.6046511627907,
+          "improvement": 29.894973743435862
         },
         "patch_information": {
           "first_period": 0.0,
-          "last_period": 21.76470588235294,
-          "improvement": 21.76470588235294
+          "last_period": 21.511627906976745,
+          "improvement": 21.511627906976745
         }
       },
-      "total_cves_analyzed": 7717,
+      "total_cves_analyzed": 7719,
       "analysis_days": 563
     },
     {
@@ -169,34 +169,6 @@
       "analysis_days": 64
     },
     {
-      "cna_name": "VulDB",
-      "total_improvement": 125.47997457088366,
-      "category_improvements": {
-        "root_cause_analysis": {
-          "first_period": 100.0,
-          "last_period": 99.58677685950413,
-          "improvement": -0.41322314049587305
-        },
-        "severity_and_impact": {
-          "first_period": 100.0,
-          "last_period": 100.0,
-          "improvement": 0.0
-        },
-        "software_identification": {
-          "first_period": 4.615384615384616,
-          "last_period": 100.0,
-          "improvement": 95.38461538461539
-        },
-        "patch_information": {
-          "first_period": 4.615384615384616,
-          "last_period": 35.12396694214876,
-          "improvement": 30.508582326764145
-        }
-      },
-      "total_cves_analyzed": 13992,
-      "analysis_days": 604
-    },
-    {
       "cna_name": "DSF",
       "total_improvement": 124.7276688453159,
       "category_improvements": {
@@ -223,6 +195,34 @@
       },
       "total_cves_analyzed": 51,
       "analysis_days": 12
+    },
+    {
+      "cna_name": "VulDB",
+      "total_improvement": 124.1025641025641,
+      "category_improvements": {
+        "root_cause_analysis": {
+          "first_period": 100.0,
+          "last_period": 99.625468164794,
+          "improvement": -0.37453183520599964
+        },
+        "severity_and_impact": {
+          "first_period": 100.0,
+          "last_period": 100.0,
+          "improvement": 0.0
+        },
+        "software_identification": {
+          "first_period": 4.615384615384616,
+          "last_period": 100.0,
+          "improvement": 95.38461538461539
+        },
+        "patch_information": {
+          "first_period": 4.615384615384616,
+          "last_period": 33.70786516853933,
+          "improvement": 29.09248055315471
+        }
+      },
+      "total_cves_analyzed": 14017,
+      "analysis_days": 604
     },
     {
       "cna_name": "ibm",
@@ -281,7 +281,7 @@
       "analysis_days": 98
     }
   ],
-  "generated_at": "2026-12-30T06:11:14.654751",
+  "generated_at": "2026-12-30T12:09:52.120337",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10
