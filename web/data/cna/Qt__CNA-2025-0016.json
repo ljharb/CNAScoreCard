@@ -34,7 +34,7 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 14,
-  "active_cna_count": 392,
+  "active_cna_count": 394,
   "percentile": 96.7,
   "cna_scoring": [
     {
@@ -150,9 +150,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-123706",
+      "cveId": "CVE-2026-100140",
       "assigningCna": "Qt",
-      "datePublished": "2026-11-27",
+      "datePublished": "2026-11-02",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -163,9 +163,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-150057",
+      "cveId": "CVE-2026-103645",
       "assigningCna": "Qt",
-      "datePublished": "2026-12-29",
+      "datePublished": "2026-11-13",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -176,9 +176,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-96432",
+      "cveId": "CVE-2026-103653",
       "assigningCna": "Qt",
-      "datePublished": "2026-10-26",
+      "datePublished": "2026-11-03",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -293,9 +293,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-100140",
+      "cveId": "CVE-2026-123706",
       "assigningCna": "Qt",
-      "datePublished": "2026-11-02",
+      "datePublished": "2026-11-27",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -306,9 +306,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-103645",
+      "cveId": "CVE-2026-150057",
       "assigningCna": "Qt",
-      "datePublished": "2026-11-13",
+      "datePublished": "2026-12-29",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -319,9 +319,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-103653",
+      "cveId": "CVE-2026-96432",
       "assigningCna": "Qt",
-      "datePublished": "2026-11-03",
+      "datePublished": "2026-10-26",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

@@ -34,8 +34,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 140,
-  "active_cna_count": 392,
-  "percentile": 64.5,
+  "active_cna_count": 394,
+  "percentile": 64.7,
   "cna_scoring": [
     {
       "total_cves": 23,
@@ -137,9 +137,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-150054",
+      "cveId": "CVE-2026-85099",
       "assigningCna": "PaperCut",
-      "datePublished": "2026-12-28",
+      "datePublished": "2026-12-10",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -202,9 +202,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-85099",
+      "cveId": "CVE-2026-150054",
       "assigningCna": "PaperCut",
-      "datePublished": "2026-12-10",
+      "datePublished": "2026-12-28",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
