@@ -207,6 +207,7 @@
     "SEC-VLab",
     "SICK_AG",
     "SN",
+    "SNOW",
     "SRA",
     "SailPoint",
     "Samsung_Mobile",
@@ -441,6 +442,6 @@
     "Uzbekistan",
     "n/a"
   ],
-  "totalCNAs": 393,
-  "generatedAt": "2026-12-31T12:09:21Z"
+  "totalCNAs": 394,
+  "generatedAt": "2026-12-31T18:08:57Z"
 }
