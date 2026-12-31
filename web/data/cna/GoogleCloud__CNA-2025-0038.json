@@ -35,8 +35,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 136,
-  "active_cna_count": 394,
-  "percentile": 65.7,
+  "active_cna_count": 393,
+  "percentile": 65.6,
   "cna_scoring": [
     {
       "total_cves": 40,
@@ -59,6 +59,19 @@
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-4644",
+      "assigningCna": "GoogleCloud",
+      "datePublished": "2026-09-04",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
     {
       "cveId": "CVE-2026-85269",
       "assigningCna": "GoogleCloud",
@@ -177,9 +190,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-4644",
+      "cveId": "CVE-2026-13745",
       "assigningCna": "GoogleCloud",
-      "datePublished": "2026-09-04",
+      "datePublished": "2026-09-10",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -258,19 +271,6 @@
       "cveId": "CVE-2026-93327",
       "assigningCna": "GoogleCloud",
       "datePublished": "2026-10-30",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-13745",
-      "assigningCna": "GoogleCloud",
-      "datePublished": "2026-09-10",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

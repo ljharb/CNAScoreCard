@@ -34,8 +34,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 141,
-  "active_cna_count": 394,
-  "percentile": 64.5,
+  "active_cna_count": 393,
+  "percentile": 64.4,
   "cna_scoring": [
     {
       "total_cves": 176,
@@ -58,6 +58,19 @@
     }
   ],
   "recent_cves": [
+    {
+      "cveId": "CVE-2026-71215",
+      "assigningCna": "TuranSec",
+      "datePublished": "2026-08-05",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
     {
       "cveId": "CVE-2026-71278",
       "assigningCna": "TuranSec",
@@ -970,19 +983,6 @@
     },
     {
       "cveId": "CVE-2026-71255",
-      "assigningCna": "TuranSec",
-      "datePublished": "2026-08-05",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-71215",
       "assigningCna": "TuranSec",
       "datePublished": "2026-08-05",
       "totalCveScore": 80,

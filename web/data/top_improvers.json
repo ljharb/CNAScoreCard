@@ -86,7 +86,7 @@
     },
     {
       "cna_name": "mitre",
-      "total_improvement": 140.95852534562215,
+      "total_improvement": 141.56891495601178,
       "category_improvements": {
         "root_cause_analysis": {
           "first_period": 70.96774193548386,
@@ -100,16 +100,16 @@
         },
         "software_identification": {
           "first_period": 38.70967741935484,
-          "last_period": 66.28571428571429,
-          "improvement": 27.576036866359452
+          "last_period": 66.47727272727273,
+          "improvement": 27.767595307917894
         },
         "patch_information": {
           "first_period": 0.0,
-          "last_period": 26.285714285714285,
-          "improvement": 26.285714285714285
+          "last_period": 26.704545454545453,
+          "improvement": 26.704545454545453
         }
       },
-      "total_cves_analyzed": 7734,
+      "total_cves_analyzed": 7735,
       "analysis_days": 564
     },
     {
@@ -226,12 +226,12 @@
     },
     {
       "cna_name": "VulDB",
-      "total_improvement": 120.27742749054227,
+      "total_improvement": 118.34498834498834,
       "category_improvements": {
         "root_cause_analysis": {
           "first_period": 100.0,
-          "last_period": 99.672131147541,
-          "improvement": -0.3278688524590052
+          "last_period": 99.69696969696969,
+          "improvement": -0.30303030303031164
         },
         "severity_and_impact": {
           "first_period": 100.0,
@@ -245,11 +245,11 @@
         },
         "patch_information": {
           "first_period": 4.615384615384616,
-          "last_period": 29.836065573770494,
-          "improvement": 25.220680958385877
+          "last_period": 27.878787878787882,
+          "improvement": 23.263403263403266
         }
       },
-      "total_cves_analyzed": 14084,
+      "total_cves_analyzed": 14109,
       "analysis_days": 605
     },
     {
@@ -281,7 +281,7 @@
       "analysis_days": 208
     }
   ],
-  "generated_at": "2026-12-31T06:11:37.550601",
+  "generated_at": "2026-12-31T12:09:19.896168",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10
