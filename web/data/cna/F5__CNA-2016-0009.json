@@ -60,58 +60,6 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-78222",
-      "assigningCna": "F5",
-      "datePublished": "2026-09-02",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-78689",
-      "assigningCna": "F5",
-      "datePublished": "2026-09-02",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-95101",
-      "assigningCna": "F5",
-      "datePublished": "2026-10-14",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-136269",
-      "assigningCna": "F5",
-      "datePublished": "2026-12-09",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-60062",
       "assigningCna": "F5",
       "datePublished": "2026-07-15",
@@ -152,6 +100,45 @@
     },
     {
       "cveId": "CVE-2026-104939",
+      "assigningCna": "F5",
+      "datePublished": "2026-10-14",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-90439",
+      "assigningCna": "F5",
+      "datePublished": "2026-09-15",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-101025",
+      "assigningCna": "F5",
+      "datePublished": "2026-10-14",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-101019",
       "assigningCna": "F5",
       "datePublished": "2026-10-14",
       "totalCveScore": 80,
@@ -333,9 +320,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-90439",
+      "cveId": "CVE-2026-78222",
       "assigningCna": "F5",
-      "datePublished": "2026-09-15",
+      "datePublished": "2026-09-02",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -346,7 +333,20 @@
       }
     },
     {
-      "cveId": "CVE-2026-101025",
+      "cveId": "CVE-2026-78689",
+      "assigningCna": "F5",
+      "datePublished": "2026-09-02",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-95101",
       "assigningCna": "F5",
       "datePublished": "2026-10-14",
       "totalCveScore": 80,
@@ -359,9 +359,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-101019",
+      "cveId": "CVE-2026-136269",
       "assigningCna": "F5",
-      "datePublished": "2026-10-14",
+      "datePublished": "2026-12-09",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

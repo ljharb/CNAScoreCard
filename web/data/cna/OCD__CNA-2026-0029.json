@@ -61,33 +61,7 @@
   ],
   "recent_cves": [
     {
-      "cveId": "CVE-2026-147487",
-      "assigningCna": "OCD",
-      "datePublished": "2026-12-30",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-147486",
-      "assigningCna": "OCD",
-      "datePublished": "2026-12-30",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-147485",
+      "cveId": "CVE-2026-89220",
       "assigningCna": "OCD",
       "datePublished": "2026-12-30",
       "totalCveScore": 100,
@@ -165,7 +139,33 @@
       }
     },
     {
-      "cveId": "CVE-2026-89220",
+      "cveId": "CVE-2026-147487",
+      "assigningCna": "OCD",
+      "datePublished": "2026-12-30",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-147486",
+      "assigningCna": "OCD",
+      "datePublished": "2026-12-30",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-147485",
       "assigningCna": "OCD",
       "datePublished": "2026-12-30",
       "totalCveScore": 100,
