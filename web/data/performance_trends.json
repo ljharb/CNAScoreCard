@@ -1240,11 +1240,11 @@
       "total_cves": 557
     },
     "2026-12-29": {
-      "root_cause_analysis": 60.69,
-      "severity_and_impact": 63.89,
-      "software_identification": 71.57,
-      "patch_information": 27.91,
-      "total_cves": 781
+      "root_cause_analysis": 60.59,
+      "severity_and_impact": 63.8,
+      "software_identification": 71.5,
+      "patch_information": 27.98,
+      "total_cves": 779
     },
     "2026-12-30": {
       "root_cause_analysis": 99.8,
@@ -1263,9 +1263,9 @@
     "2027-01-01": {
       "root_cause_analysis": 100.0,
       "severity_and_impact": 100.0,
-      "software_identification": 68.04,
-      "patch_information": 51.55,
-      "total_cves": 97
+      "software_identification": 83.57,
+      "patch_information": 67.15,
+      "total_cves": 207
     }
   },
   "rolling_trends": {
@@ -2644,35 +2644,35 @@
       "days_in_average": 7
     },
     "2026-12-29": {
-      "root_cause_analysis": 93.84,
-      "severity_and_impact": 84.13,
-      "software_identification": 60.4,
-      "patch_information": 37.32,
-      "total_cves": 3152,
+      "root_cause_analysis": 93.82,
+      "severity_and_impact": 84.12,
+      "software_identification": 60.39,
+      "patch_information": 37.33,
+      "total_cves": 3150,
       "days_in_average": 7
     },
     "2026-12-30": {
-      "root_cause_analysis": 94.01,
-      "severity_and_impact": 82.6,
-      "software_identification": 62.35,
-      "patch_information": 38.58,
-      "total_cves": 2921,
+      "root_cause_analysis": 93.99,
+      "severity_and_impact": 82.59,
+      "software_identification": 62.34,
+      "patch_information": 38.59,
+      "total_cves": 2919,
       "days_in_average": 7
     },
     "2026-12-31": {
-      "root_cause_analysis": 94.06,
-      "severity_and_impact": 82.77,
-      "software_identification": 63.53,
-      "patch_information": 41.61,
-      "total_cves": 3200,
+      "root_cause_analysis": 94.04,
+      "severity_and_impact": 82.76,
+      "software_identification": 63.52,
+      "patch_information": 41.62,
+      "total_cves": 3198,
       "days_in_average": 7
     },
     "2027-01-01": {
-      "root_cause_analysis": 94.06,
-      "severity_and_impact": 83.64,
-      "software_identification": 65.15,
-      "patch_information": 44.72,
-      "total_cves": 3082,
+      "root_cause_analysis": 94.04,
+      "severity_and_impact": 83.62,
+      "software_identification": 67.36,
+      "patch_information": 46.96,
+      "total_cves": 3190,
       "days_in_average": 7
     }
   },
@@ -2681,5 +2681,5 @@
     "end_date": "2027-01-01",
     "total_days": 180
   },
-  "generated_at": "2027-01-01T12:08:56.145547"
+  "generated_at": "2027-01-01T18:08:36.518469"
 }
