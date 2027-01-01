@@ -36,8 +36,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 141,
-  "active_cna_count": 391,
-  "percentile": 64.2,
+  "active_cna_count": 392,
+  "percentile": 64.3,
   "cna_scoring": [
     {
       "total_cves": 7674,
@@ -4404,6 +4404,32 @@
     },
     {
       "cveId": "CVE-2026-115906",
+      "assigningCna": "GitHub_M",
+      "datePublished": "2026-10-26",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-116682",
+      "assigningCna": "GitHub_M",
+      "datePublished": "2026-10-27",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-116585",
       "assigningCna": "GitHub_M",
       "datePublished": "2026-10-26",
       "totalCveScore": 80,
@@ -18719,32 +18745,6 @@
       "cveId": "CVE-2026-42142",
       "assigningCna": "GitHub_M",
       "datePublished": "2026-08-11",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-116682",
-      "assigningCna": "GitHub_M",
-      "datePublished": "2026-10-27",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-116585",
-      "assigningCna": "GitHub_M",
-      "datePublished": "2026-10-26",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -93414,6 +93414,32 @@
       }
     },
     {
+      "cveId": "CVE-2026-61645",
+      "assigningCna": "GitHub_M",
+      "datePublished": "2026-10-29",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-61637",
+      "assigningCna": "GitHub_M",
+      "datePublished": "2026-11-11",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-135392",
       "assigningCna": "GitHub_M",
       "datePublished": "2026-11-24",
@@ -99787,32 +99813,6 @@
       "cveId": "CVE-2026-61627",
       "assigningCna": "GitHub_M",
       "datePublished": "2026-10-30",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-61645",
-      "assigningCna": "GitHub_M",
-      "datePublished": "2026-10-29",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-61637",
-      "assigningCna": "GitHub_M",
-      "datePublished": "2026-11-11",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

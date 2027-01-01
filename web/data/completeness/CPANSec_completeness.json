@@ -117,18 +117,18 @@
     "cna_scorecard_category": null
   },
   {
-    "field": "containers.cna.solutions",
-    "percent": 93.6,
-    "cve_count": 633,
+    "field": "containers.adp",
+    "percent": 93.8,
+    "cve_count": 634,
     "total_cves": 676,
     "importance": "Medium",
     "description": "",
     "cna_scorecard_category": null
   },
   {
-    "field": "containers.adp",
-    "percent": 93.5,
-    "cve_count": 632,
+    "field": "containers.cna.solutions",
+    "percent": 93.6,
+    "cve_count": 633,
     "total_cves": 676,
     "importance": "Medium",
     "description": "",
