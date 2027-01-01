@@ -125,6 +125,19 @@
       }
     },
     {
+      "cveId": "CVE-2026-12345",
+      "assigningCna": "PSF",
+      "datePublished": "2026-09-29",
+      "totalCveScore": 75,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 10
+      }
+    },
+    {
       "cveId": "CVE-2026-6879",
       "assigningCna": "PSF",
       "datePublished": "2026-07-28",
@@ -141,19 +154,6 @@
       "cveId": "CVE-2026-114583",
       "assigningCna": "PSF",
       "datePublished": "2026-10-22",
-      "totalCveScore": 75,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-12345",
-      "assigningCna": "PSF",
-      "datePublished": "2026-09-29",
       "totalCveScore": 75,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

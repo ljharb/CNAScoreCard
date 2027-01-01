@@ -5129,6 +5129,45 @@
       }
     },
     {
+      "cveId": "CVE-2026-20672",
+      "assigningCna": "apple",
+      "datePublished": "2026-07-27",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-20683",
+      "assigningCna": "apple",
+      "datePublished": "2026-09-14",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-20679",
+      "assigningCna": "apple",
+      "datePublished": "2026-08-21",
+      "totalCveScore": 50,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 0,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
       "cveId": "CVE-2026-114023",
       "assigningCna": "apple",
       "datePublished": "2026-11-20",
@@ -5379,45 +5418,6 @@
       "cveId": "CVE-2026-114017",
       "assigningCna": "apple",
       "datePublished": "2026-12-14",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-20672",
-      "assigningCna": "apple",
-      "datePublished": "2026-07-27",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-20683",
-      "assigningCna": "apple",
-      "datePublished": "2026-09-14",
-      "totalCveScore": 50,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 0,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-20679",
-      "assigningCna": "apple",
-      "datePublished": "2026-08-21",
       "totalCveScore": 50,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

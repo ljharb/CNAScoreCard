@@ -163,19 +163,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-123626",
-      "assigningCna": "Fluid_Attacks",
-      "datePublished": "2026-11-24",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
       "cveId": "CVE-2026-128115",
       "assigningCna": "Fluid_Attacks",
       "datePublished": "2026-12-01",
@@ -192,6 +179,19 @@
       "cveId": "CVE-2026-102626",
       "assigningCna": "Fluid_Attacks",
       "datePublished": "2026-10-02",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-123626",
+      "assigningCna": "Fluid_Attacks",
+      "datePublished": "2026-11-24",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

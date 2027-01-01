@@ -33,9 +33,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 27,
+  "rank": 28,
   "active_cna_count": 392,
-  "percentile": 93.4,
+  "percentile": 93.1,
   "cna_scoring": [
     {
       "total_cves": 24,
@@ -189,9 +189,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-114586",
+      "cveId": "CVE-2026-102916",
       "assigningCna": "illumos",
-      "datePublished": "2026-12-01",
+      "datePublished": "2026-10-09",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -202,9 +202,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-102916",
+      "cveId": "CVE-2026-114586",
       "assigningCna": "illumos",
-      "datePublished": "2026-10-09",
+      "datePublished": "2026-12-01",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
