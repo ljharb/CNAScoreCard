@@ -34,7 +34,7 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 1,
-  "active_cna_count": 394,
+  "active_cna_count": 391,
   "percentile": 100.0,
   "cna_scoring": [
     {
@@ -88,6 +88,84 @@
       "cveId": "CVE-2026-115450",
       "assigningCna": "Secur0",
       "datePublished": "2026-10-22",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-77780",
+      "assigningCna": "Secur0",
+      "datePublished": "2026-08-21",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-77759",
+      "assigningCna": "Secur0",
+      "datePublished": "2026-08-21",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-78365",
+      "assigningCna": "Secur0",
+      "datePublished": "2026-08-24",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-78337",
+      "assigningCna": "Secur0",
+      "datePublished": "2026-08-24",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-104024",
+      "assigningCna": "Secur0",
+      "datePublished": "2026-10-15",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-104025",
+      "assigningCna": "Secur0",
+      "datePublished": "2026-10-15",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -241,9 +319,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-77780",
+      "cveId": "CVE-2026-80430",
       "assigningCna": "Secur0",
-      "datePublished": "2026-08-21",
+      "datePublished": "2026-09-25",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -254,9 +332,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-77759",
+      "cveId": "CVE-2026-80432",
       "assigningCna": "Secur0",
-      "datePublished": "2026-08-21",
+      "datePublished": "2026-09-25",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -267,9 +345,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-78365",
+      "cveId": "CVE-2026-80431",
       "assigningCna": "Secur0",
-      "datePublished": "2026-08-24",
+      "datePublished": "2026-09-25",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -280,35 +358,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-78337",
+      "cveId": "CVE-2026-102514",
       "assigningCna": "Secur0",
-      "datePublished": "2026-08-24",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-104024",
-      "assigningCna": "Secur0",
-      "datePublished": "2026-10-15",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-104025",
-      "assigningCna": "Secur0",
-      "datePublished": "2026-10-15",
+      "datePublished": "2026-10-01",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -387,58 +439,6 @@
       "cveId": "CVE-2026-82911",
       "assigningCna": "Secur0",
       "datePublished": "2026-09-04",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-80430",
-      "assigningCna": "Secur0",
-      "datePublished": "2026-09-25",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-80432",
-      "assigningCna": "Secur0",
-      "datePublished": "2026-09-25",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-80431",
-      "assigningCna": "Secur0",
-      "datePublished": "2026-09-25",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-102514",
-      "assigningCna": "Secur0",
-      "datePublished": "2026-10-01",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

@@ -33,9 +33,9 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 26,
-  "active_cna_count": 394,
-  "percentile": 93.7,
+  "rank": 27,
+  "active_cna_count": 391,
+  "percentile": 93.4,
   "cna_scoring": [
     {
       "total_cves": 13,
@@ -111,9 +111,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-163604",
+      "cveId": "CVE-2026-78416",
       "assigningCna": "Hackrate",
-      "datePublished": "2026-12-31",
+      "datePublished": "2026-08-24",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -124,9 +124,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-78416",
+      "cveId": "CVE-2026-163604",
       "assigningCna": "Hackrate",
-      "datePublished": "2026-08-24",
+      "datePublished": "2026-12-31",
       "totalCveScore": 90,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
