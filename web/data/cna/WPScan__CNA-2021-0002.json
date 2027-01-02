@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "WPScan",
-    "total_cves": 2625,
-    "total_cves_scored": 2625,
+    "total_cves": 2626,
+    "total_cves_scored": 2626,
     "organizationName": "WPScan",
     "scope": "WordPress core, plugins, and themes.",
     "advisories": [
@@ -42,14 +42,14 @@
   },
   "trend_direction": "steady",
   "trend_description": "No significant change",
-  "rank": 362,
-  "active_cna_count": 391,
+  "rank": 363,
+  "active_cna_count": 392,
   "percentile": 7.7,
   "cna_scoring": [
     {
-      "total_cves": 2625,
-      "total_cves_scored": 2625,
-      "recent_cves_count": 2625,
+      "total_cves": 2626,
+      "total_cves_scored": 2626,
+      "recent_cves_count": 2626,
       "overall_average_score": 66.28,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 14.99,
@@ -12551,6 +12551,19 @@
       "cveId": "CVE-2026-132059",
       "assigningCna": "WPScan",
       "datePublished": "2026-12-25",
+      "totalCveScore": 65,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-132052",
+      "assigningCna": "WPScan",
+      "datePublished": "2027-01-02",
       "totalCveScore": 65,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

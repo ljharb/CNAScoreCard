@@ -34,8 +34,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 133,
-  "active_cna_count": 391,
-  "percentile": 66.2,
+  "active_cna_count": 392,
+  "percentile": 66.3,
   "cna_scoring": [
     {
       "total_cves": 675,
@@ -826,19 +826,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-115817",
-      "assigningCna": "CPANSec",
-      "datePublished": "2026-10-25",
-      "totalCveScore": 85,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 0,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
       "cveId": "CVE-2026-116265",
       "assigningCna": "CPANSec",
       "datePublished": "2026-10-28",
@@ -1512,6 +1499,19 @@
         "severityAndImpactContext": 0,
         "softwareIdentification": 0,
         "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-115817",
+      "assigningCna": "CPANSec",
+      "datePublished": "2026-10-25",
+      "totalCveScore": 85,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 0,
+        "softwareIdentification": 10,
+        "patchinfo": 10
       }
     },
     {
