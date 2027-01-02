@@ -36,8 +36,8 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 141,
-  "active_cna_count": 390,
-  "percentile": 64.1,
+  "active_cna_count": 391,
+  "percentile": 64.2,
   "cna_scoring": [
     {
       "total_cves": 7628,
@@ -92803,9 +92803,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-135399",
+      "cveId": "CVE-2026-61637",
       "assigningCna": "GitHub_M",
-      "datePublished": "2026-11-25",
+      "datePublished": "2026-11-11",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -92816,9 +92816,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-61637",
+      "cveId": "CVE-2026-135399",
       "assigningCna": "GitHub_M",
-      "datePublished": "2026-11-11",
+      "datePublished": "2026-11-25",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,

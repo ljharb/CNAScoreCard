@@ -142,12 +142,12 @@
     },
     {
       "cna_name": "VulDB",
-      "total_improvement": 100.09660669001329,
+      "total_improvement": 100.60803082294865,
       "category_improvements": {
         "root_cause_analysis": {
           "first_period": 100.0,
-          "last_period": 99.70414201183432,
-          "improvement": -0.2958579881656789
+          "last_period": 99.70501474926255,
+          "improvement": -0.2949852507374544
         },
         "severity_and_impact": {
           "first_period": 100.0,
@@ -161,12 +161,12 @@
         },
         "patch_information": {
           "first_period": 2.0408163265306123,
-          "last_period": 26.923076923076927,
-          "improvement": 24.882260596546313
+          "last_period": 27.43362831858407,
+          "improvement": 25.392811992053456
         }
       },
-      "total_cves_analyzed": 8240,
-      "analysis_days": 302
+      "total_cves_analyzed": 8246,
+      "analysis_days": 303
     },
     {
       "cna_name": "AMZN",
@@ -281,7 +281,7 @@
       "analysis_days": 73
     }
   ],
-  "generated_at": "2027-01-02T00:12:28.348286",
+  "generated_at": "2027-01-02T06:09:37.061405",
   "analysis_criteria": {
     "minimum_cves": 5,
     "top_n_count": 10

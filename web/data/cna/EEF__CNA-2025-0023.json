@@ -35,7 +35,7 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 10,
-  "active_cna_count": 390,
+  "active_cna_count": 391,
   "percentile": 97.7,
   "cna_scoring": [
     {
@@ -440,6 +440,19 @@
       "cveId": "CVE-2026-115627",
       "assigningCna": "EEF",
       "datePublished": "2026-10-25",
+      "totalCveScore": 100,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 10,
+        "patchinfo": 10
+      }
+    },
+    {
+      "cveId": "CVE-2026-42792",
+      "assigningCna": "EEF",
+      "datePublished": "2026-07-27",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -1194,19 +1207,6 @@
       "cveId": "CVE-2026-114216",
       "assigningCna": "EEF",
       "datePublished": "2026-10-26",
-      "totalCveScore": 100,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 10,
-        "patchinfo": 10
-      }
-    },
-    {
-      "cveId": "CVE-2026-42792",
-      "assigningCna": "EEF",
-      "datePublished": "2026-07-27",
       "totalCveScore": 100,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
