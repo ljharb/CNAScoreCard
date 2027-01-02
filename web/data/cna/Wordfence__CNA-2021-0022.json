@@ -1,8 +1,8 @@
 {
   "cna_info": {
     "cna": "Wordfence",
-    "total_cves": 2947,
-    "total_cves_scored": 2947,
+    "total_cves": 2913,
+    "total_cves_scored": 2913,
     "organizationName": "Wordfence",
     "scope": "WordPress Plugins, Themes, and Core Vulnerabilities discovered by, or reported to, the Wordfence/Defiant team. Also, vulnerabilities in third-party software discovered by the Wordfence/Defiant team that are not in another CNA’s scope.",
     "advisories": [
@@ -35,13 +35,13 @@
   "trend_direction": "steady",
   "trend_description": "No significant change",
   "rank": 141,
-  "active_cna_count": 391,
-  "percentile": 64.2,
+  "active_cna_count": 390,
+  "percentile": 64.1,
   "cna_scoring": [
     {
-      "total_cves": 2947,
-      "total_cves_scored": 2947,
-      "recent_cves_count": 2947,
+      "total_cves": 2913,
+      "total_cves_scored": 2913,
+      "recent_cves_count": 2913,
       "overall_average_score": 80.0,
       "average_foundational_completeness": 50.0,
       "average_root_cause_analysis": 15.0,
@@ -4532,19 +4532,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-2387",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-2520",
       "assigningCna": "Wordfence",
       "datePublished": "2026-09-08",
@@ -7951,19 +7938,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-9107",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-9235",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-09",
@@ -8708,19 +8682,6 @@
       "cveId": "CVE-2026-6639",
       "assigningCna": "Wordfence",
       "datePublished": "2026-08-05",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-6070",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -9667,19 +9628,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-7517",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-7456",
       "assigningCna": "Wordfence",
       "datePublished": "2026-08-05",
@@ -10148,19 +10096,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-12158",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-12122",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-02",
@@ -10499,19 +10434,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-12754",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-12536",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-13",
@@ -10580,19 +10502,6 @@
       "cveId": "CVE-2026-12239",
       "assigningCna": "Wordfence",
       "datePublished": "2026-11-17",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-12224",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -10707,35 +10616,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-12408",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-12128",
       "assigningCna": "Wordfence",
       "datePublished": "2026-08-15",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-12135",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -10837,35 +10720,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-12127",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-12124",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-28",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-12110",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -10941,19 +10798,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-12902",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-12956",
       "assigningCna": "Wordfence",
       "datePublished": "2026-09-09",
@@ -10970,19 +10814,6 @@
       "cveId": "CVE-2026-12738",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-11",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-12435",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -11035,19 +10866,6 @@
       "cveId": "CVE-2026-12427",
       "assigningCna": "Wordfence",
       "datePublished": "2026-11-11",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-12923",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -11201,19 +11019,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-12904",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-12843",
       "assigningCna": "Wordfence",
       "datePublished": "2026-09-05",
@@ -11240,61 +11045,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-12113",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-12154",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-06",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-12090",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-12142",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-12133",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -11425,19 +11178,6 @@
       "cveId": "CVE-2026-12743",
       "assigningCna": "Wordfence",
       "datePublished": "2026-08-14",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-12732",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -23824,19 +23564,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-11981",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-11600",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-02",
@@ -24110,35 +23837,9 @@
       }
     },
     {
-      "cveId": "CVE-2026-11988",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-11598",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-28",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-11380",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -24191,19 +23892,6 @@
       "cveId": "CVE-2026-11601",
       "assigningCna": "Wordfence",
       "datePublished": "2026-10-03",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-11823",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -24373,19 +24061,6 @@
       "cveId": "CVE-2026-11608",
       "assigningCna": "Wordfence",
       "datePublished": "2026-09-19",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-11387",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -27061,19 +26736,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-1239",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-1359",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-11",
@@ -27272,6 +26934,19 @@
       "cveId": "CVE-2026-1641",
       "assigningCna": "Wordfence",
       "datePublished": "2026-09-19",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-156503",
+      "assigningCna": "Wordfence",
+      "datePublished": "2027-01-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -28673,19 +28348,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-13246",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-13203",
       "assigningCna": "Wordfence",
       "datePublished": "2026-09-01",
@@ -28702,19 +28364,6 @@
       "cveId": "CVE-2026-13447",
       "assigningCna": "Wordfence",
       "datePublished": "2026-09-05",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-13228",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -29037,19 +28686,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-13443",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-13005",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-16",
@@ -29076,19 +28712,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-13454",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-13262",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-11",
@@ -29105,19 +28728,6 @@
       "cveId": "CVE-2026-13439",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-21",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-13468",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -29157,19 +28767,6 @@
       "cveId": "CVE-2026-13116",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-11",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-13733",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -29222,19 +28819,6 @@
       "cveId": "CVE-2026-13191",
       "assigningCna": "Wordfence",
       "datePublished": "2026-09-19",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-13015",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -29417,19 +29001,6 @@
       "cveId": "CVE-2026-13770",
       "assigningCna": "Wordfence",
       "datePublished": "2026-09-19",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-13731",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -31000,19 +30571,6 @@
       }
     },
     {
-      "cveId": "CVE-2026-10095",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
       "cveId": "CVE-2026-10628",
       "assigningCna": "Wordfence",
       "datePublished": "2026-07-11",
@@ -31120,19 +30678,6 @@
       "cveId": "CVE-2026-10035",
       "assigningCna": "Wordfence",
       "datePublished": "2026-08-16",
-      "totalCveScore": 80,
-      "scoreBreakdown": {
-        "foundationalCompleteness": 50,
-        "rootCauseAnalysis": 15,
-        "severityAndImpactContext": 15,
-        "softwareIdentification": 0,
-        "patchinfo": 0
-      }
-    },
-    {
-      "cveId": "CVE-2026-10096",
-      "assigningCna": "Wordfence",
-      "datePublished": "2026-07-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
@@ -37230,6 +36775,19 @@
       "cveId": "CVE-2026-147726",
       "assigningCna": "Wordfence",
       "datePublished": "2026-12-17",
+      "totalCveScore": 80,
+      "scoreBreakdown": {
+        "foundationalCompleteness": 50,
+        "rootCauseAnalysis": 15,
+        "severityAndImpactContext": 15,
+        "softwareIdentification": 0,
+        "patchinfo": 0
+      }
+    },
+    {
+      "cveId": "CVE-2026-147263",
+      "assigningCna": "Wordfence",
+      "datePublished": "2027-01-01",
       "totalCveScore": 80,
       "scoreBreakdown": {
         "foundationalCompleteness": 50,
